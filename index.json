@@ -1807,6 +1807,39 @@
       ]
     },
     {
+      "name": "dsh-world",
+      "title": {
+        "en": "dsh-world"
+      },
+      "description": {
+        "en": "Cross-session memory, persona and life routines for DSH, with a world console, tool-free compaction, native QQ and Windows WeChat messaging, group history and quoted replies"
+      },
+      "homepage": "https://github.com/chenkezhen480/dsh-world",
+      "repository": {
+        "url": "https://github.com/chenkezhen480/dsh-world"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 576,
+          "updated": 1796289335
+        }
+      },
+      "versions": [
+        {
+          "version": "0.8.7",
+          "publishTimestamp": 1796289335,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/chenkezhen480/dsh-world",
+            "commit": "8b5d85bd12681c0b7a27543c0cd9c3143c3c486c"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-at-file",
       "title": {
         "en": "dsh-at-file"
