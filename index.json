@@ -1901,6 +1901,39 @@
       ]
     },
     {
+      "name": "dsh-mobile-plugin",
+      "title": {
+        "en": "dsh-mobile-plugin"
+      },
+      "description": {
+        "en": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x, peers resolved by the host)"
+      },
+      "homepage": "https://github.com/WNLUO/dsh-mobile-plugin",
+      "repository": {
+        "url": "https://github.com/WNLUO/dsh-mobile-plugin"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 566,
+          "updated": 1796227884
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.156",
+          "publishTimestamp": 1796227884,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/WNLUO/dsh-mobile-plugin",
+            "commit": "1a77bdbc1a8b45453805f370ff84c4113c52e55e"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-agent-compare",
       "title": {
         "en": "dsh-agent-compare"
