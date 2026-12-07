@@ -1807,6 +1807,36 @@
       ]
     },
     {
+      "name": "dsh-marktext",
+      "title": {
+        "en": "dsh-marktext"
+      },
+      "description": {
+        "en": "MarkText (muya) WYSIWYG Markdown editor in the DeepSeek Harness right sidebar: open .md files, edit them as rendered documents, save back with a version guard."
+      },
+      "homepage": "https://github.com/Roland0511/dsh-marktext",
+      "repository": {
+        "url": "https://github.com/Roland0511/dsh-marktext"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 590,
+          "updated": 1796366062
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.17",
+          "publishTimestamp": 1796366062,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Roland0511/dsh-marktext",
+            "commit": "328ae10a1fd8c0a5001d2f05e5456328ed7bdf74"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-world",
       "title": {
         "en": "dsh-world"
