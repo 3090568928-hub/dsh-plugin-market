@@ -1807,6 +1807,39 @@
       ]
     },
     {
+      "name": "dsh-dl-server",
+      "title": {
+        "en": "dsh-download-server"
+      },
+      "description": {
+        "en": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness."
+      },
+      "homepage": "https://github.com/Jestions-dev/dsh-download-server",
+      "repository": {
+        "url": "https://github.com/Jestions-dev/dsh-download-server"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 603,
+          "updated": 1797077018
+        }
+      },
+      "versions": [
+        {
+          "version": "0.10.2",
+          "publishTimestamp": 1797077018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jestions-dev/dsh-download-server",
+            "commit": "26aae1135d0ab1e1f467bdcfedcafd7e70a1ca5c"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-marktext",
       "title": {
         "en": "dsh-marktext"
