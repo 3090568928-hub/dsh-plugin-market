@@ -1870,6 +1870,39 @@
       ]
     },
     {
+      "name": "google-trends-for-agent",
+      "title": {
+        "en": "google-trends-for-agent"
+      },
+      "description": {
+        "en": "Search-interest signals for AI agents — an unofficial Google Trends client"
+      },
+      "homepage": "https://github.com/meka-im/google-trends-for-agent",
+      "repository": {
+        "url": "https://github.com/meka-im/google-trends-for-agent"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 584,
+          "updated": 1796770304
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.69",
+          "publishTimestamp": 1796770304,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/meka-im/google-trends-for-agent",
+            "commit": "2ec04637cff7e8a46e451011b037b259b49b048d"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-world",
       "title": {
         "en": "dsh-world"
