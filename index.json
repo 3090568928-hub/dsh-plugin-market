@@ -1551,6 +1551,39 @@
       ]
     },
     {
+      "name": "@model-go/dsh-modelgo-provider",
+      "title": {
+        "en": "dsh-modelgo-provider"
+      },
+      "description": {
+        "en": "ModelGo model provider for DeepSeek Harness: ModelGo models in the model picker, with the key set on the plugin page or in Settings → Models and models read from the site's /v1/models."
+      },
+      "homepage": "https://github.com/modelgo/dsh-modelgo-provider",
+      "repository": {
+        "url": "https://github.com/modelgo/dsh-modelgo-provider"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 742,
+          "updated": 1797570067
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1797570067,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/modelgo/dsh-modelgo-provider",
+            "commit": "d407626dfeaab64c592c78667b0f0772f39968e9"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "@mnemon-dev/dsh-mnemon",
       "title": {
         "en": "mnemon"
