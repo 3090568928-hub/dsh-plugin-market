@@ -1267,6 +1267,39 @@
       ]
     },
     {
+      "name": "dsh-uumit-remote",
+      "title": {
+        "en": "dsh-uumit-remote"
+      },
+      "description": {
+        "en": "在手机或其他电脑上远程打开这台 DeepSeek Harness，支持扫码配对、授权访问和邀请分享。"
+      },
+      "homepage": "https://github.com/uumit-ai/dsh-uumit-remote",
+      "repository": {
+        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 902,
+          "updated": 1797910423
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1797910423,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/uumit-ai/dsh-uumit-remote",
+            "commit": "6cc6dc9540694d4e93d25582150ef6e72e82d8a5"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-startup-screen",
       "title": {
         "en": "dsh-startup-screen"
