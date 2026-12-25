@@ -32,15 +32,12 @@ node scripts/build.mjs
 node tests/test-build.mjs
 ```
 
-## 一键启用云端定时自动刷新
+## 云端定时自动刷新
 
-本仓库已在 `docs/refresh-index.yml.example` 提供完整的 GitHub Actions 定时工作流模板（每天 UTC `02:00` 与 `14:00` 自动运行，即北京时间早 10 点 / 晚 10 点，亦支持手动触发；仅在 `index.json` 实际变更时提交推送并触发 Pages 部署，直接使用 Actions 内置 `GITHUB_TOKEN`，零个人 PAT）。
+本仓库已启用 GitHub Actions 定时工作流 `.github/workflows/refresh-index.yml`（每天 UTC `02:00` 与 `14:00` 自动运行，即北京时间早 10 点 / 晚 10 点，亦支持 `workflow_dispatch` 手动触发；仅在 `index.json` 实际变更时提交推送并自动触发 Pages 部署，直接使用 Actions 内置 `GITHUB_TOKEN`，零个人 PAT）。
 
-待本地 `gh` CLI 具备 `workflow` 权限后，执行以下命令即可激活：
+手动触发云端刷新：
 
 ```powershell
-gh auth refresh -s workflow
-git mv docs/refresh-index.yml.example .github/workflows/refresh-index.yml
-git commit -m "ci: enable scheduled index refresh workflow"
-git push origin main
+gh workflow run refresh-index.yml --repo 3090568928-hub/dsh-plugin-market
 ```

@@ -31,8 +31,8 @@ check('node --check passes on scripts/build.mjs and tests/test-build.mjs', () =>
   execFileSync(process.execPath, ['--check', path.join(repoRoot, 'tests/test-build.mjs')]);
 });
 
-check('docs/refresh-index.yml.example contains required workflow fields', () => {
-  const wf = fs.readFileSync(path.join(repoRoot, 'docs/refresh-index.yml.example'), 'utf8');
+check('.github/workflows/refresh-index.yml contains required workflow fields', () => {
+  const wf = fs.readFileSync(path.join(repoRoot, '.github/workflows/refresh-index.yml'), 'utf8');
   assert.ok(!wf.startsWith('---'), 'Must not start with YAML front matter for Jekyll safety');
   for (const token of [
     'schedule:',
