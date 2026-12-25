@@ -251,7 +251,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 41240,
+          "stars": 41242,
           "updated": 1798189835
         }
       },
@@ -281,7 +281,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 32831,
+          "stars": 32836,
           "updated": 1798167199
         }
       },
@@ -346,18 +346,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 21900,
-          "updated": 1798214692
+          "stars": 21925,
+          "updated": 1798219606
         }
       },
       "versions": [
         {
           "version": "1.8.24",
-          "publishTimestamp": 1798214692,
+          "publishTimestamp": 1798219606,
           "source": {
             "type": "git",
             "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-            "commit": "0a1e903f92ff4c42089e80bdb30b752a9a01e506"
+            "commit": "f04f95ad5659fb09f2fd74d852f01197faa48b18"
           }
         }
       ]
@@ -446,7 +446,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 11293,
+          "stars": 11296,
           "updated": 1798213179
         }
       },
@@ -476,7 +476,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 10781,
+          "stars": 10786,
           "updated": 1798192584
         }
       },
@@ -542,7 +542,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7523,
+          "stars": 7525,
           "updated": 1791870646
         }
       },
@@ -603,13 +603,13 @@
       "metadata": {
         "sortKeys": {
           "stars": 6558,
-          "updated": 1798215235
+          "updated": 1798220435
         }
       },
       "versions": [
         {
           "version": "0.5.11",
-          "publishTimestamp": 1798215235,
+          "publishTimestamp": 1798220435,
           "source": {
             "type": "git",
             "url": "https://github.com/T-Auto/dsh-ops",
@@ -670,7 +670,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 3321,
+          "stars": 3329,
           "updated": 1797927173
         }
       },
@@ -737,14 +737,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2614,
-          "updated": 1798215732
+          "stars": 2615,
+          "updated": 1798223043
         }
       },
       "versions": [
         {
           "version": "3.1.0-alpha.2.1",
-          "publishTimestamp": 1798215732,
+          "publishTimestamp": 1798223043,
           "source": {
             "type": "git",
             "url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
@@ -767,7 +767,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2611,
+          "stars": 2612,
           "updated": 1797994447
         }
       },
@@ -863,7 +863,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2219,
+          "stars": 2220,
           "updated": 1796500990
         }
       },
@@ -991,13 +991,13 @@
       "metadata": {
         "sortKeys": {
           "stars": 1677,
-          "updated": 1798119561
+          "updated": 1798217606
         }
       },
       "versions": [
         {
           "version": "1.27.0",
-          "publishTimestamp": 1798119561,
+          "publishTimestamp": 1798217606,
           "source": {
             "type": "git",
             "url": "https://github.com/zhoushoujianwork/easyeda-agent",
@@ -1053,7 +1053,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1404,
+          "stars": 1405,
           "updated": 1797597653
         }
       },
@@ -1119,17 +1119,17 @@
       "metadata": {
         "sortKeys": {
           "stars": 1334,
-          "updated": 1798213672
+          "updated": 1798222550
         }
       },
       "versions": [
         {
           "version": "3.7.0",
-          "publishTimestamp": 1798213672,
+          "publishTimestamp": 1798222550,
           "source": {
             "type": "git",
             "url": "https://github.com/ysr666/dsh-vision-router",
-            "commit": "5184650f2bdbd50eeecfd9b550414e89f85f1978"
+            "commit": "2cfae5c6471d6b6c2d1c773f5ab663f8ba4ee3f4"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.5 <0.3.1-0 || =0.4.0-alpha.1"
@@ -1247,7 +1247,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1203,
+          "stars": 1206,
           "updated": 1794596232
         }
       },
@@ -1280,7 +1280,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1197,
+          "stars": 1198,
           "updated": 1787289803
         }
       },
@@ -1310,14 +1310,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1113,
-          "updated": 1798206094
+          "stars": 1115,
+          "updated": 1798222752
         }
       },
       "versions": [
         {
           "version": "0.5.222",
-          "publishTimestamp": 1798206094,
+          "publishTimestamp": 1798222752,
           "source": {
             "type": "git",
             "url": "https://github.com/WNLUO/dsh-mobile-plugin",
@@ -1412,7 +1412,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1068,
+          "stars": 1074,
           "updated": 1798200488
         }
       },
@@ -1478,7 +1478,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1034,
+          "stars": 1035,
           "updated": 1791044987
         }
       },
@@ -1598,7 +1598,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 915,
+          "stars": 918,
           "updated": 1798004621
         }
       },
@@ -1631,7 +1631,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 898,
+          "stars": 899,
           "updated": 1797328561
         }
       },
@@ -1828,7 +1828,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 779,
+          "stars": 781,
           "updated": 1798200867
         }
       },
@@ -1959,17 +1959,17 @@
       "metadata": {
         "sortKeys": {
           "stars": 692,
-          "updated": 1798201726
+          "updated": 1798220964
         }
       },
       "versions": [
         {
           "version": "0.9.6",
-          "publishTimestamp": 1798201726,
+          "publishTimestamp": 1798220964,
           "source": {
             "type": "git",
             "url": "https://github.com/chenkezhen480/dsh-world",
-            "commit": "3ad174d816d507667aa0e4ffeeb2e37333521cf9"
+            "commit": "0c41d995edd952244d657ef81a8a49b0f98a8fa8"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
