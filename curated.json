@@ -1,0 +1,318 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Curated DSH plugins",
+    "zh": "DSH 精选插件"
+  },
+  "description": {
+    "en": "Hand-picked DeepSeek Harness plugins hosted on GitHub, pinned to a commit with their real engines.dsh.",
+    "zh": "手工挑选的 GitHub 托管 DSH 插件，钉到具体 commit，并带上真实 engines.dsh 兼容范围。"
+  },
+  "metadata": {
+    "categories": {
+      "ui": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
+      },
+      "skill": {
+        "title": {
+          "en": "Skills",
+          "zh": "技能"
+        }
+      },
+      "market": {
+        "title": {
+          "en": "Marketplace",
+          "zh": "市场"
+        }
+      },
+      "tools": {
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
+      },
+      "workflow": {
+        "title": {
+          "en": "Workflow",
+          "zh": "工作流"
+        }
+      },
+      "fun": {
+        "title": {
+          "en": "Fun",
+          "zh": "娱乐"
+        }
+      },
+      "remote": {
+        "title": {
+          "en": "Remote",
+          "zh": "远程"
+        }
+      }
+    },
+    "sortKeys": {
+      "stars": {
+        "title": {
+          "en": "GitHub stars",
+          "zh": "GitHub 星标"
+        },
+        "order": "desc"
+      },
+      "updated": {
+        "title": {
+          "en": "Last updated",
+          "zh": "最近更新"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@deepseek-harness-tui/dsh-tui",
+      "title": {
+        "en": "dsh-TUI",
+        "zh": "DSH 的终端界面"
+      },
+      "description": {
+        "en": "Interactive terminal interface for DeepSeek Harness agents, sessions and tools.",
+        "zh": "在终端里跑 DSH 会话的 TUI：像素鲸鱼、鼠标交互，一个命令装好。"
+      },
+      "homepage": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "repository": {
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+      },
+      "metadata": {
+        "category": "ui",
+        "sortKeys": {
+          "stars": 8117,
+          "updated": 1795247874
+        }
+      },
+      "versions": [
+        {
+          "version": "0.20.2",
+          "publishTimestamp": 1795247874,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+            "commit": "1c087baeff0961998e057415177aeb364e4d97e3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@michengai/dsh-skills-manager",
+      "title": {
+        "en": "dsh-skills-manager",
+        "zh": "技能管理器"
+      },
+      "description": {
+        "en": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
+        "zh": "统一加载、查看和安全管理本机 Agent Skills，避免技能冲突与越权。"
+      },
+      "homepage": "https://github.com/MichengAI/dsh-skills-manager",
+      "repository": {
+        "url": "https://github.com/MichengAI/dsh-skills-manager"
+      },
+      "metadata": {
+        "category": "skill",
+        "sortKeys": {
+          "stars": 605,
+          "updated": 1795401808
+        }
+      },
+      "versions": [
+        {
+          "version": "1.5.1",
+          "publishTimestamp": 1795401808,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MichengAI/dsh-skills-manager",
+            "commit": "442a14e53c7cdbbc509c5a74d22f1cb1b7f7bef8"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-autofit",
+      "title": {
+        "en": "dsh-autofit",
+        "zh": "插件自动适配"
+      },
+      "description": {
+        "en": "DSH (DeepSeek Harness) plugin autofit: trial-install any plugin in a throwaway profile, auto-repair incompatible ones, install only what passes. Companion of DSH Plugin Radar.",
+        "zh": "装前做兼容检查与试装，不兼容时自动迁移，降低升级 DSH 后插件损坏的概率。"
+      },
+      "homepage": "https://github.com/AdamPlatin123/dsh-autofit",
+      "repository": {
+        "url": "https://github.com/AdamPlatin123/dsh-autofit"
+      },
+      "metadata": {
+        "category": "tools",
+        "sortKeys": {
+          "stars": 0,
+          "updated": 1795403070
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1795403070,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AdamPlatin123/dsh-autofit",
+            "commit": "c18ce3582ae0ad7dd341dcf38b0c149e0f923748"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-pstack",
+      "title": {
+        "en": "dsh-pstack",
+        "zh": "PStack 工作流"
+      },
+      "description": {
+        "en": "pstack for DeepSeek Harness: rigorous agent workflows ported from cursor/plugins.",
+        "zh": "把 cursor/plugins 里那套严谨的 agent 工作流移植到 DSH。"
+      },
+      "homepage": "https://github.com/l246804/dsh-pstack",
+      "repository": {
+        "url": "https://github.com/l246804/dsh-pstack"
+      },
+      "metadata": {
+        "category": "workflow",
+        "sortKeys": {
+          "stars": 39,
+          "updated": 1795403186
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.2",
+          "publishTimestamp": 1795403186,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/l246804/dsh-pstack",
+            "commit": "5fe6d5ef21dd62b95c9ea9c9437352951db41550"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-release-radar",
+      "title": {
+        "en": "dsh-release-radar",
+        "zh": "更新雷达"
+      },
+      "description": {
+        "en": "Watches the plugins installed in your DSH profile and floats a badge when a newer release exists — registry versions compared by semver, GitHub installs compared by pinned commit. Update one row, or update everything in one click; the badge stays put and turns green when you are current.",
+        "zh": "盯着已装插件，有新版本时浮出徽标提醒；不点就不装。"
+      },
+      "homepage": "https://github.com/be-lu-ga/dsh-release-radar",
+      "repository": {
+        "url": "https://github.com/be-lu-ga/dsh-release-radar"
+      },
+      "metadata": {
+        "category": "tools",
+        "sortKeys": {
+          "stars": 1,
+          "updated": 1795403127
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1795403127,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/be-lu-ga/dsh-release-radar",
+            "commit": "43ea14d5e1a0af8eec575b1b745636f487655aab"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@scottzhb-hue/dsh-ai-translation",
+      "title": {
+        "en": "dsh-ai-translation",
+        "zh": "AI 翻译"
+      },
+      "description": {
+        "en": "AI-assisted translation workbench for DeepSeek Harness — a fork of CAIT with local enhancements (segment merge/split, AI chat, term capture, draft recovery, route robustness, usage stats).",
+        "zh": "在 DSH 里做 AI 辅助翻译，保留原文结构的双语输出。"
+      },
+      "homepage": "https://github.com/scottzhb-hue/dsh-ai-translation",
+      "repository": {
+        "url": "https://github.com/scottzhb-hue/dsh-ai-translation"
+      },
+      "metadata": {
+        "category": "tools",
+        "sortKeys": {
+          "stars": 0,
+          "updated": 1795402982
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1795402982,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/scottzhb-hue/dsh-ai-translation",
+            "commit": "56bb71b7c02cf0bc3989ac0a87735e8bd5451051"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-task-mascot",
+      "title": {
+        "en": "dsh-task-mascot",
+        "zh": "任务桌宠"
+      },
+      "description": {
+        "en": "metsh · Task Mascot — 真跟着 Agent 每一步工具调用在动。A DeepSeek Harness Web plugin whose mascot acts out every live tool call (read / write / edit / search / run / plan / sub-agent / wait / error) with step cards in chat, shows the agent's own todo checklist with an end-of-turn wrap-up, and estimates each turn's cost locally. Swappable character packs (大肥鱼, Claude娘).",
+        "zh": "跟着 Agent 每一步工具调用动起来的桌面宠物，用来直观看到任务进度。"
+      },
+      "homepage": "https://github.com/sherconan/dsh-task-mascot",
+      "repository": {
+        "url": "https://github.com/sherconan/dsh-task-mascot"
+      },
+      "metadata": {
+        "category": "fun",
+        "sortKeys": {
+          "stars": 0,
+          "updated": 1795402374
+        }
+      },
+      "versions": [
+        {
+          "version": "2.2.0",
+          "publishTimestamp": 1795402374,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/sherconan/dsh-task-mascot",
+            "commit": "1129b3a86874303473835010209ca8bdd1349251"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}

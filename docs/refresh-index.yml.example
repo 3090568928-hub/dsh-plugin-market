@@ -1,0 +1,48 @@
+name: Refresh DSH Plugin Market Index
+
+on:
+  schedule:
+    # Twice daily: 02:00 UTC and 14:00 UTC (10:00 and 22:00 UTC+8)
+    - cron: '0 2,14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-index
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Rebuild plugin market index
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/build.mjs
+
+      - name: Validate built index and state
+        run: node tests/test-build.mjs
+
+      - name: Commit and push updated index (skip if unchanged)
+        run: |
+          if git diff --quiet -- index.json; then
+            echo "index.json unchanged; skipping commit"
+            exit 0
+          fi
+          BUILT_AT="$(node -p "JSON.parse(require('fs').readFileSync('state.json','utf8')).builtAt")"
+          TOTAL="$(node -p "JSON.parse(require('fs').readFileSync('state.json','utf8')).total")"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.json state.json
+          git commit -m "chore(index): refresh ${BUILT_AT} (${TOTAL} plugins)"
+          git push origin HEAD:main

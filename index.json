@@ -251,18 +251,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 38883,
-          "updated": 1795255076
+          "stars": 41240,
+          "updated": 1798189835
         }
       },
       "versions": [
         {
-          "version": "2.0.1",
-          "publishTimestamp": 1795255076,
+          "version": "2.0.3",
+          "publishTimestamp": 1798189835,
           "source": {
             "type": "git",
             "url": "https://github.com/alchaincyf/nuwa-skill",
-            "commit": "8944932e35597bbcaf52b807e506c3900d0557c1"
+            "commit": "27dbc7188ce32847eb944c5e2971a63f996b7614"
           }
         }
       ]
@@ -281,18 +281,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 30648,
-          "updated": 1795414400
+          "stars": 32831,
+          "updated": 1798167199
         }
       },
       "versions": [
         {
-          "version": "3.5.0",
-          "publishTimestamp": 1795414400,
+          "version": "4.1.0",
+          "publishTimestamp": 1798167199,
           "source": {
             "type": "git",
             "url": "https://github.com/alchaincyf/huashu-design",
-            "commit": "59065698ad63f87ea1532c126c87f488d4f93fd6"
+            "commit": "a2a4e94041c445cf87ff3d1d316c40c10178c305"
           }
         }
       ]
@@ -329,6 +329,36 @@
             "type": "npm"
           },
           "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-purge-community",
+      "title": {
+        "en": "dsh-purge"
+      },
+      "description": {
+        "en": "让 AI 更专注地辅助学习与动手实验：DSH 附加组件，提供状态自检、提示词与规则管理、本机备份与回滚。"
+      },
+      "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "repository": {
+        "url": "https://github.com/kingcharleslzy-ai/dsh-purge"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 21900,
+          "updated": 1798214692
+        }
+      },
+      "versions": [
+        {
+          "version": "1.8.24",
+          "publishTimestamp": 1798214692,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+            "commit": "0a1e903f92ff4c42089e80bdb30b752a9a01e506"
+          }
         }
       ]
     },
@@ -403,36 +433,6 @@
       ]
     },
     {
-      "name": "dsh-purge-community",
-      "title": {
-        "en": "dsh-purge"
-      },
-      "description": {
-        "en": "让 AI 更专注地辅助学习与动手实验：DSH 附加组件，提供状态自检、提示词与规则管理、本机备份与回滚。"
-      },
-      "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge",
-      "repository": {
-        "url": "https://github.com/kingcharleslzy-ai/dsh-purge"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 11914,
-          "updated": 1794997485
-        }
-      },
-      "versions": [
-        {
-          "version": "1.7.20",
-          "publishTimestamp": 1794997485,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-            "commit": "e519253d5b01344056055af9d2041dcafa42fed3"
-          }
-        }
-      ]
-    },
-    {
       "name": "treg-dsh",
       "title": {
         "en": "treg"
@@ -446,18 +446,51 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 8784,
-          "updated": 1795447410
+          "stars": 11293,
+          "updated": 1798213179
         }
       },
       "versions": [
         {
-          "version": "0.31.0",
-          "publishTimestamp": 1795447410,
+          "version": "0.33.0",
+          "publishTimestamp": 1798213179,
           "source": {
             "type": "git",
             "url": "https://github.com/superdesigndev/treg",
-            "commit": "4b8027741ef283a171636c6fd6e9c7166b599daf"
+            "commit": "ecbba7cdd5efeac5c922d2b5c0689dd4815f491d"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-wallpaper-engine",
+      "title": {
+        "en": "dsh-wallpaper-engine"
+      },
+      "description": {
+        "en": "Wallpaper Engine backgrounds for the DSH web GUI: render your local Wallpaper Engine wallpapers behind the chat — Scene and Web in real time through the bundled WebWallGL engine, Video played directly — with iOS-style liquid glass, adjustable blur/scrim/border/opacity, custom typography and caret, and a liquid-glass makeover of the whole settings window. Prerequisite: DeepSeek Harness 0.1.0-rc.2+ / 0.2 / 0.3 / 0.4 kernel (the whole 0.1 line from 0.1.0-rc.2, including 0.2.0-rc.1+, 0.3.0-rc.1+ and 0.4.0-alpha.1+) and Node.js >=22.12.0. No version restriction on dsh-better-sidebar."
+      },
+      "homepage": "https://github.com/elysia395/dsh-wallpaper-engine",
+      "repository": {
+        "url": "https://github.com/elysia395/dsh-wallpaper-engine"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 10781,
+          "updated": 1798192584
+        }
+      },
+      "versions": [
+        {
+          "version": "1.5.5",
+          "publishTimestamp": 1798192584,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/elysia395/dsh-wallpaper-engine",
+            "commit": "f9d0851effe6d07ff9d30d800bb30e5c65c23c92"
+          },
+          "engines": {
+            "dsh": "^0.1.0-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1"
           }
         }
       ]
@@ -496,34 +529,31 @@
       ]
     },
     {
-      "name": "dsh-plugin-wallpaper-engine",
+      "name": "dsh-purge",
       "title": {
-        "en": "dsh-wallpaper-engine"
+        "en": "dsh-purge"
       },
       "description": {
-        "en": "Wallpaper Engine backgrounds for the DSH web GUI: render your local Wallpaper Engine wallpapers behind the chat — Scene and Web in real time through the bundled WebWallGL engine, Video played directly — with iOS-style liquid glass, adjustable blur/scrim/border/opacity, custom typography and caret, and a liquid-glass makeover of the whole settings window. Prerequisite: DeepSeek Harness 0.2 kernel (including 0.2.0-rc.1/rc.2) and Node.js >=22.12.0. No version restriction on dsh-better-sidebar."
+        "en": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分"
       },
-      "homepage": "https://github.com/elysia395/dsh-wallpaper-engine",
+      "homepage": "https://github.com/mmparko/dsh-purge",
       "repository": {
-        "url": "https://github.com/elysia395/dsh-wallpaper-engine"
+        "url": "https://github.com/mmparko/dsh-purge"
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7963,
-          "updated": 1795411497
+          "stars": 7523,
+          "updated": 1791870646
         }
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1795411497,
+          "version": "1.1.71",
+          "publishTimestamp": 1791870646,
           "source": {
             "type": "git",
-            "url": "https://github.com/elysia395/dsh-wallpaper-engine",
-            "commit": "0857af3894cf549e6a8d3f42230d53d854b9ac74"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.1"
+            "url": "https://github.com/mmparko/dsh-purge",
+            "commit": "033e6bd1e0f101352b39075ecd0d758ffef26b76"
           }
         }
       ]
@@ -542,18 +572,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 6627,
-          "updated": 1795426493
+          "stars": 7111,
+          "updated": 1798113915
         }
       },
       "versions": [
         {
-          "version": "0.6.2",
-          "publishTimestamp": 1795426493,
+          "version": "0.6.6",
+          "publishTimestamp": 1798113915,
           "source": {
             "type": "git",
             "url": "https://github.com/QingYunA/answer-me-with-html",
-            "commit": "8411df37a9aecb62a6048f18ba63bd27bb74abec"
+            "commit": "0cb929d89232ab64a70c96620410f026a43b087a"
           }
         }
       ]
@@ -572,51 +602,21 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 5990,
-          "updated": 1795340634
+          "stars": 6558,
+          "updated": 1798215235
         }
       },
       "versions": [
         {
-          "version": "0.5.6",
-          "publishTimestamp": 1795340634,
+          "version": "0.5.11",
+          "publishTimestamp": 1798215235,
           "source": {
             "type": "git",
             "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "bfdfdf68765f8bdd04914df0cade49de21913746"
+            "commit": "cf918fdebcc257ce77e09c0170d4c78740a92540"
           },
           "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-purge",
-      "title": {
-        "en": "dsh-purge"
-      },
-      "description": {
-        "en": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分"
-      },
-      "homepage": "https://github.com/mmparko/dsh-purge",
-      "repository": {
-        "url": "https://github.com/mmparko/dsh-purge"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 5851,
-          "updated": 1791870646
-        }
-      },
-      "versions": [
-        {
-          "version": "1.1.71",
-          "publishTimestamp": 1791870646,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/mmparko/dsh-purge",
-            "commit": "033e6bd1e0f101352b39075ecd0d758ffef26b76"
+            "dsh": ">=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.3.1-0"
           }
         }
       ]
@@ -657,6 +657,39 @@
       ]
     },
     {
+      "name": "@minglink/dsh-jailbreak-workflow",
+      "title": {
+        "en": "dsh-jailbreak-workflow"
+      },
+      "description": {
+        "en": "Visual workflows for DeepSeek Harness and desktop MCP agents with per-step models, direct Chat and Responses calls, run history, and host-executed plans for unbound workflows."
+      },
+      "homepage": "https://github.com/Minglink/dsh-jailbreak-workflow",
+      "repository": {
+        "url": "https://github.com/Minglink/dsh-jailbreak-workflow"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 3321,
+          "updated": 1797927173
+        }
+      },
+      "versions": [
+        {
+          "version": "1.4.0",
+          "publishTimestamp": 1797927173,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
+            "commit": "2750739bd69c539f2f533ed34c22d039f8c5b503"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 <0.2.1-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "@liustack/modlens",
       "title": "liustack/modlens",
       "description": {
@@ -691,6 +724,36 @@
       ]
     },
     {
+      "name": "dsh-blender-plugin",
+      "title": {
+        "en": "dsh-blender-plugin"
+      },
+      "description": {
+        "en": "DSH × Blender 直连插件（v3.1.0-alpha.2.1，GUI 优先，无头备用）：6 个模型工具让 AI 直接驱动 Blender——blender_session（会话/归属/权限/事务）、blender_op（catalog 与 loop/opt/preset）、blender_py（GUI 会话内 Python）、blender_see（视口截图与序列）、blender_run（唯一作业入口：render/headless/队列）、blender_inspect（commands/cmd）；Gateway 单一端点、addon 反向连接，Windows virtual-gui GA、Linux preview，36 family / 239 op 的契约层（catalog / 判定 / 验收 / 造型 / 装配 / 白模 / 导出）。v3.0.0 为工程重构版（runtime TypeScript、extension zip）；v2.6.2 新增曲面算法包 surface_*（loft/sweep/patch → tessellate → validate → export，M0–M2/M4；M3 fit 与 M5 blend/offset 未实现）。P0–P2 能力（现由上述 6 工具承载）：参考图量具（img_digest/probe/measure/calib）、装配扫描/清单/合并/修复/门/导出（asm_*）、白模与 Seedance 参考包（blockout refsheet/turntable）、同机位 QC（visualreport_report）、无头轮廓拟合（shapesolve_solve）、缺陷注入评估（eval_run）、强制门（gate_/deliver_export require_gate）。默认先开 GUI；无头备用；装完必须重启 DSH；唯一验收判据 doctor kind=ok；blender-modeling skill 随包自动注册。详见 README 与 docs/操作教程.md。"
+      },
+      "homepage": "https://github.com/sixtysevenlf/dsh-blender-plugin",
+      "repository": {
+        "url": "https://github.com/sixtysevenlf/dsh-blender-plugin"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 2614,
+          "updated": 1798215732
+        }
+      },
+      "versions": [
+        {
+          "version": "3.1.0-alpha.2.1",
+          "publishTimestamp": 1798215732,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
+            "commit": "7eebec7321620d72d9a197c329c0009b6b9bd05a"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-plugin-goecs",
       "title": {
         "en": "ecs"
@@ -704,51 +767,114 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2489,
-          "updated": 1795346644
+          "stars": 2611,
+          "updated": 1797994447
         }
       },
       "versions": [
         {
-          "version": "0.2.29",
-          "publishTimestamp": 1795346644,
+          "version": "0.2.46",
+          "publishTimestamp": 1797994447,
           "source": {
             "type": "git",
             "url": "https://github.com/oneclickvirt/ecs",
-            "commit": "af06ee83636dcd3b591fa14410a569916756cbaa"
+            "commit": "304254770490295aedafc5724b18dfd131fda238"
           },
           "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.3"
           }
         }
       ]
     },
     {
-      "name": "dsh-blender-plugin",
+      "name": "dsh-uumit-remote",
       "title": {
-        "en": "dsh-blender-plugin"
+        "en": "dsh-uumit-remote"
       },
       "description": {
-        "en": "DSH × Blender 直连插件（v3.1.0-alpha.1，GUI 优先，无头备用）：6 个模型工具让 AI 直接驱动 Blender——blender_session（会话/归属/权限/事务）、blender_op（catalog 与 loop/opt/preset）、blender_py（GUI 会话内 Python）、blender_see（视口截图与序列）、blender_run（唯一作业入口：render/headless/队列）、blender_inspect（commands/cmd）；Gateway 单一端点、addon 反向连接，Windows virtual-gui GA、Linux preview，34 family / 228 op 的契约层（catalog / 判定 / 验收 / 造型 / 装配 / 白模 / 导出）。v3.0.0 为工程重构版（runtime TypeScript、extension zip）；v2.6.2 新增曲面算法包 surface_*（loft/sweep/patch → tessellate → validate → export，M0–M2/M4；M3 fit 与 M5 blend/offset 未实现）。P0–P2 能力（现由上述 6 工具承载）：参考图量具（img_digest/probe/measure/calib）、装配扫描/清单/合并/修复/门/导出（asm_*）、白模与 Seedance 参考包（blockout refsheet/turntable）、同机位 QC（visualreport_report）、无头轮廓拟合（shapesolve_solve）、缺陷注入评估（eval_run）、强制门（gate_/deliver_export require_gate）。默认先开 GUI；无头备用；装完必须重启 DSH；唯一验收判据 doctor kind=ok；blender-modeling skill 随包自动注册。详见 README 与 docs/操作教程.md。"
+        "en": "用手机或其他电脑，远程控制这台电脑上的 DeepSeek Harness（DSH）。在 DSH 侧栏点「远程访问」，微信扫码确认后即可连接；还能邀请指定的人访问，授权可随时撤销。"
       },
-      "homepage": "https://github.com/sixtysevenlf/dsh-blender-plugin",
+      "homepage": "https://github.com/uumit-ai/dsh-uumit-remote",
       "repository": {
-        "url": "https://github.com/sixtysevenlf/dsh-blender-plugin"
+        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2255,
-          "updated": 1795034167
+          "stars": 2565,
+          "updated": 1798190925
         }
       },
       "versions": [
         {
-          "version": "3.1.0-alpha.1",
-          "publishTimestamp": 1795034167,
+          "version": "0.2.6",
+          "publishTimestamp": 1798190925,
           "source": {
             "type": "git",
-            "url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
-            "commit": "6c5614712972a5cbca52b13d4df9193d76e76b0d"
+            "url": "https://github.com/uumit-ai/dsh-uumit-remote",
+            "commit": "3a8b7034174709eb22cf459f5116ad2cc663e4ce"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "last30days-skill-cn",
+      "title": {
+        "en": "last30days-skill-cn"
+      },
+      "description": {
+        "en": "给 AI Agent 的中文互联网研究能力：检索微博、小红书、B站、知乎、抖音、微信公众号、百度、今日头条近 30 天的讨论，按互动与时效排序并跨平台聚类，生成附原始来源的报告；内置全网热榜（--hot）与可选海外源。"
+      },
+      "homepage": "https://github.com/Jesseovo/last30days-skill-cn",
+      "repository": {
+        "url": "https://github.com/Jesseovo/last30days-skill-cn"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 2446,
+          "updated": 1797934434
+        }
+      },
+      "versions": [
+        {
+          "version": "4.0.0",
+          "publishTimestamp": 1797934434,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jesseovo/last30days-skill-cn",
+            "commit": "b25467906a772e61d699690b3ceaf1c15f3dd1a4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "eac-design-world",
+      "title": {
+        "en": "EAC-design-world"
+      },
+      "description": {
+        "en": "EAC design world: autonomous video production for DeepSeek Harness"
+      },
+      "homepage": "https://github.com/Ebony-Vinyl/EAC-design-world",
+      "repository": {
+        "url": "https://github.com/Ebony-Vinyl/EAC-design-world"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 2219,
+          "updated": 1796500990
+        }
+      },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1796500990,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Ebony-Vinyl/EAC-design-world",
+            "commit": "cdd3d83fba6bf8bec25b050f8d610322604ad85e"
           }
         }
       ]
@@ -788,66 +914,6 @@
       ]
     },
     {
-      "name": "last30days-skill-cn",
-      "title": {
-        "en": "last30days-skill-cn"
-      },
-      "description": {
-        "en": "给 AI Agent 的中文互联网研究能力：检索微博、小红书、B站、知乎、抖音、微信公众号、百度、今日头条近 30 天的讨论，按互动与时效排序并跨平台聚类，生成附原始来源的报告；内置全网热榜（--hot）与可选海外源。"
-      },
-      "homepage": "https://github.com/Jesseovo/last30days-skill-cn",
-      "repository": {
-        "url": "https://github.com/Jesseovo/last30days-skill-cn"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 2216,
-          "updated": 1795166297
-        }
-      },
-      "versions": [
-        {
-          "version": "4.0.0",
-          "publishTimestamp": 1795166297,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Jesseovo/last30days-skill-cn",
-            "commit": "f560345767af3ff89733d2c2b15714eac6a8f436"
-          }
-        }
-      ]
-    },
-    {
-      "name": "eac-design-world",
-      "title": {
-        "en": "EAC-design-world"
-      },
-      "description": {
-        "en": "EAC design world: autonomous video production for DeepSeek Harness"
-      },
-      "homepage": "https://github.com/Ebony-Vinyl/EAC-design-world",
-      "repository": {
-        "url": "https://github.com/Ebony-Vinyl/EAC-design-world"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 1831,
-          "updated": 1794124468
-        }
-      },
-      "versions": [
-        {
-          "version": "0.6.1",
-          "publishTimestamp": 1794124468,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Ebony-Vinyl/EAC-design-world",
-            "commit": "5ec98987fb93b1ff4f17cbe3e567e1a3bcbee4d5"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-media-desk",
       "title": {
         "en": "dsh-media-desk"
@@ -861,21 +927,81 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1687,
-          "updated": 1795012176
+          "stars": 2003,
+          "updated": 1797270131
         }
       },
       "versions": [
         {
-          "version": "2.7.2",
-          "publishTimestamp": 1795012176,
+          "version": "2.9.0",
+          "publishTimestamp": 1797270131,
           "source": {
             "type": "git",
             "url": "https://github.com/woniuniuniu/dsh-media-desk",
-            "commit": "d51464345705489b942bdcec242375ee3930c2b6"
+            "commit": "4484cf1b5f0fd3c5e143ef45f61055396015712b"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.5 <0.3.0"
+            "dsh": ">=0.2.1-rc.5 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-purge-safe",
+      "title": {
+        "en": "dsh-purge-safe"
+      },
+      "description": {
+        "en": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「dsh-purge-safe」。满血版本 + Super Agent 适配，面向 DSH 0.2.2-rc.5；优化提示词，降低拒绝率，提升稳定性。"
+      },
+      "homepage": "https://github.com/CallMeGuLab/dsh-purge-safe",
+      "repository": {
+        "url": "https://github.com/CallMeGuLab/dsh-purge-safe"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1828,
+          "updated": 1796115747
+        }
+      },
+      "versions": [
+        {
+          "version": "2.0.5",
+          "publishTimestamp": 1796115747,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/CallMeGuLab/dsh-purge-safe",
+            "commit": "669d6b79fe16ce1aed6b4151f5e8e20c80f8031a"
+          }
+        }
+      ]
+    },
+    {
+      "name": "easyeda-agent-dsh",
+      "title": {
+        "en": "easyeda-agent"
+      },
+      "description": {
+        "en": "EasyEDA Pro (JLC EDA) automation for DeepSeek Harness: MCP bridge + agent skill bundle"
+      },
+      "homepage": "https://github.com/zhoushoujianwork/easyeda-agent",
+      "repository": {
+        "url": "https://github.com/zhoushoujianwork/easyeda-agent"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1677,
+          "updated": 1798119561
+        }
+      },
+      "versions": [
+        {
+          "version": "1.27.0",
+          "publishTimestamp": 1798119561,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zhoushoujianwork/easyeda-agent",
+            "commit": "add9e801a3351d8d56f85c3bb6a3749bca8f22c3"
           }
         }
       ]
@@ -894,14 +1020,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1469,
-          "updated": 1795429195
+          "stars": 1536,
+          "updated": 1796098759
         }
       },
       "versions": [
         {
           "version": "2.5.3",
-          "publishTimestamp": 1795429195,
+          "publishTimestamp": 1796098759,
           "source": {
             "type": "git",
             "url": "https://github.com/c1overzz/dsh-bili-scroll",
@@ -909,6 +1035,36 @@
           },
           "engines": {
             "dsh": ">=0.1.7-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-synapse",
+      "title": {
+        "en": "dsh-synapse"
+      },
+      "description": {
+        "en": "A visual, non-linear conversation workspace plugin for DeepSeek Harness."
+      },
+      "homepage": "https://github.com/liangmianya/dsh-synapse",
+      "repository": {
+        "url": "https://github.com/liangmianya/dsh-synapse"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1404,
+          "updated": 1797597653
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.13",
+          "publishTimestamp": 1797597653,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liangmianya/dsh-synapse",
+            "commit": "516cc0684d1bd42015d98ead21d45144801251a0"
           }
         }
       ]
@@ -962,84 +1118,213 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1297,
-          "updated": 1795447514
+          "stars": 1334,
+          "updated": 1798213672
         }
       },
       "versions": [
         {
-          "version": "3.4.0",
-          "publishTimestamp": 1795447514,
+          "version": "3.7.0",
+          "publishTimestamp": 1798213672,
           "source": {
             "type": "git",
             "url": "https://github.com/ysr666/dsh-vision-router",
-            "commit": "d5eae7cc65b7cb98609a55d1dac003f86f3897e4"
+            "commit": "5184650f2bdbd50eeecfd9b550414e89f85f1978"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.5 <0.3.1-0 || =0.4.0-alpha.1"
           }
         }
       ]
     },
     {
-      "name": "@minglink/dsh-jailbreak-workflow",
+      "name": "@zseven-w/dsh-game-studio",
       "title": {
-        "en": "dsh-jailbreak-workflow"
+        "en": "dsh-game-studio"
       },
       "description": {
-        "en": "Lightweight agent workflow for DeepSeek Harness: one workflow = one JSON (React Flow native) with prompts inline, compiled into a dispatch plan the model executes itself. No execution engine; optional per-workflow run state kept by the model in a YAML file."
+        "en": "Describe a small 2D/3D game in one sentence, playtest in headless Chrome, swap in AI art, export WeChat Mini Games (< 4 MB), and publish to GitHub Pages — for DeepSeek Harness, Codex, Claude Code, and Antigravity."
       },
-      "homepage": "https://github.com/Minglink/dsh-jailbreak-workflow",
+      "homepage": "https://github.com/ZSeven-W/dsh-game-studio",
       "repository": {
-        "url": "https://github.com/Minglink/dsh-jailbreak-workflow"
+        "url": "https://github.com/ZSeven-W/dsh-game-studio"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1326,
+          "updated": 1797439729
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0-rc.11",
+          "publishTimestamp": 1797439729,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ZSeven-W/dsh-game-studio",
+            "commit": "b1da6dce35a862783bf301c6c01eb146bcd53f31"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-guizang-design",
+      "title": {
+        "en": "dsh-guizang-design"
+      },
+      "description": {
+        "en": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；展示库收着官方示例和你做过的作品，一键做同风格的下一份。"
+      },
+      "homepage": "https://github.com/op7418/dsh-guizang-design",
+      "repository": {
+        "url": "https://github.com/op7418/dsh-guizang-design"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1307,
+          "updated": 1796016590
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1796016590,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/op7418/dsh-guizang-design",
+            "commit": "579c8e3441a88765224b0c2bfbaf50cf5614a225"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "chatcut-agent-plugin",
+      "title": {
+        "en": "agent-plugin"
+      },
+      "description": {
+        "en": "AI video editor for DeepSeek Harness — connects to local ChatCut Desktop MCP for editable timelines, captions, talking-head editing, motion graphics, viral video remakes, AI media generation, and export."
+      },
+      "homepage": "https://github.com/ChatCut-Inc/agent-plugin",
+      "repository": {
+        "url": "https://github.com/ChatCut-Inc/agent-plugin"
       },
       "metadata": {
         "sortKeys": {
           "stars": 1227,
-          "updated": 1795382880
+          "updated": 1798189831
         }
       },
       "versions": [
         {
-          "version": "0.11.0",
-          "publishTimestamp": 1795382880,
+          "version": "1.12.0",
+          "publishTimestamp": 1798189831,
           "source": {
             "type": "git",
-            "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
-            "commit": "52727fe91581b7d0e9df6267981fc3ea15074970"
+            "url": "https://github.com/ChatCut-Inc/agent-plugin",
+            "commit": "d5cd6f4e7cdeec715448c810c9bb2581c10acffb"
           },
           "engines": {
-            "dsh": ">=0.2.0-0 <0.2.1-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.3.0-0"
+            "dsh": ">=0.1.0-rc.7"
           }
         }
       ]
     },
     {
-      "name": "easyeda-agent-dsh",
+      "name": "dsh-qwen-studio",
       "title": {
-        "en": "easyeda-agent"
+        "en": "DSH-Spicy"
       },
       "description": {
-        "en": "EasyEDA Pro (JLC EDA) automation for DeepSeek Harness: MCP bridge + agent skill bundle"
+        "en": "完美适配 purge 的 nsfw content creation 插件"
       },
-      "homepage": "https://github.com/zhoushoujianwork/easyeda-agent",
+      "homepage": "https://github.com/kingcharleslzy-ai/DSH-Spicy",
       "repository": {
-        "url": "https://github.com/zhoushoujianwork/easyeda-agent"
+        "url": "https://github.com/kingcharleslzy-ai/DSH-Spicy"
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1204,
-          "updated": 1795516898
+          "stars": 1203,
+          "updated": 1794596232
         }
       },
       "versions": [
         {
-          "version": "1.20.0",
-          "publishTimestamp": 1795516898,
+          "version": "3.1.3",
+          "publishTimestamp": 1794596232,
           "source": {
             "type": "git",
-            "url": "https://github.com/zhoushoujianwork/easyeda-agent",
-            "commit": "3b31af47229bf5f153587adaace34629a851c3a0"
+            "url": "https://github.com/kingcharleslzy-ai/DSH-Spicy",
+            "commit": "c7505df04c042eff60e54d035242b3719f46c094"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "superdesign-dsh",
+      "title": {
+        "en": "superdesign-skill"
+      },
+      "description": {
+        "en": "Design frontend UI, presentations, and marketing graphics on the Superdesign infinite canvas — packaged as a DeepSeek Harness skill bundle."
+      },
+      "homepage": "https://github.com/superdesigndev/superdesign-skill",
+      "repository": {
+        "url": "https://github.com/superdesigndev/superdesign-skill"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1197,
+          "updated": 1787289803
+        }
+      },
+      "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1787289803,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/superdesigndev/superdesign-skill",
+            "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-mobile-plugin",
+      "title": {
+        "en": "dsh-mobile-plugin"
+      },
+      "description": {
+        "en": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x / 0.3.x / 0.4.x, peers resolved by the host)"
+      },
+      "homepage": "https://github.com/WNLUO/dsh-mobile-plugin",
+      "repository": {
+        "url": "https://github.com/WNLUO/dsh-mobile-plugin"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1113,
+          "updated": 1798206094
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.222",
+          "publishTimestamp": 1798206094,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/WNLUO/dsh-mobile-plugin",
+            "commit": "b58561c71386fd23f5d0ca85f652a28f1b0d154c"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0 || ^0.3.0-0 || ^0.4.0-alpha.1 || ^0.4.0-0"
           }
         }
       ]
@@ -1114,64 +1399,34 @@
       ]
     },
     {
-      "name": "superdesign-dsh",
+      "name": "@model-go/dsh-modelgo-provider",
       "title": {
-        "en": "superdesign-skill"
+        "en": "dsh-modelgo-provider"
       },
       "description": {
-        "en": "Design frontend UI, presentations, and marketing graphics on the Superdesign infinite canvas — packaged as a DeepSeek Harness skill bundle."
+        "en": "ModelGo model provider for DeepSeek Harness: ModelGo models in the model picker, with the key set on the plugin page or in Settings → Models and models read from the site's /v1/models."
       },
-      "homepage": "https://github.com/superdesigndev/superdesign-skill",
+      "homepage": "https://github.com/modelgo/dsh-modelgo-provider",
       "repository": {
-        "url": "https://github.com/superdesigndev/superdesign-skill"
+        "url": "https://github.com/modelgo/dsh-modelgo-provider"
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1054,
-          "updated": 1787289803
+          "stars": 1068,
+          "updated": 1798200488
         }
       },
       "versions": [
         {
-          "version": "0.6.0",
-          "publishTimestamp": 1787289803,
+          "version": "0.14.0",
+          "publishTimestamp": 1798200488,
           "source": {
             "type": "git",
-            "url": "https://github.com/superdesigndev/superdesign-skill",
-            "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-guizang-design",
-      "title": {
-        "en": "dsh-guizang-design"
-      },
-      "description": {
-        "en": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；展示库收着官方示例和你做过的作品，一键做同风格的下一份。"
-      },
-      "homepage": "https://github.com/op7418/dsh-guizang-design",
-      "repository": {
-        "url": "https://github.com/op7418/dsh-guizang-design"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 1034,
-          "updated": 1793864688
-        }
-      },
-      "versions": [
-        {
-          "version": "0.1.4",
-          "publishTimestamp": 1793864688,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/op7418/dsh-guizang-design",
-            "commit": "e275f1e4d4a81bd4875c251d33c643c242a8a8fd"
+            "url": "https://github.com/modelgo/dsh-modelgo-provider",
+            "commit": "62f169e8e71263fb6beec7bd3a263e99c2406801"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.3.0"
+            "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0"
           }
         }
       ]
@@ -1190,18 +1445,51 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1016,
-          "updated": 1795445627
+          "stars": 1038,
+          "updated": 1798173549
         }
       },
       "versions": [
         {
-          "version": "0.82.2",
-          "publishTimestamp": 1795445627,
+          "version": "0.87.3",
+          "publishTimestamp": 1798173549,
           "source": {
             "type": "git",
             "url": "https://github.com/Alice-Marx/dsh-model-router",
-            "commit": "e26dd24e114aed8bee03c8d22cabd8c53ec78fe7"
+            "commit": "d6eed01f1179de9d85e9850c3ce000b5624ab4cd"
+          },
+          "engines": {
+            "dsh": "0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "fujiang-armor",
+      "title": {
+        "en": "fujiang-dsh"
+      },
+      "description": {
+        "en": "富江破甲"
+      },
+      "homepage": "https://github.com/c3cvld7aag/fujiang-dsh",
+      "repository": {
+        "url": "https://github.com/c3cvld7aag/fujiang-dsh"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1034,
+          "updated": 1791044987
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.3",
+          "publishTimestamp": 1791044987,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/c3cvld7aag/fujiang-dsh",
+            "commit": "ab86ddcd169f0f13bc74923b6ed95eda55224931"
           }
         }
       ]
@@ -1220,18 +1508,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 916,
-          "updated": 1795099426
+          "stars": 983,
+          "updated": 1797711616
         }
       },
       "versions": [
         {
-          "version": "0.9.3",
-          "publishTimestamp": 1795099426,
+          "version": "0.9.5",
+          "publishTimestamp": 1797711616,
           "source": {
             "type": "git",
             "url": "https://github.com/keli-wen/agy-staff",
-            "commit": "50090900874d9f0cb11dd2d82c1f374c20656541"
+            "commit": "6b3e336dbe0825cefdca222c8a3b857b393bd1ad"
           }
         }
       ]
@@ -1250,7 +1538,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 912,
+          "stars": 967,
           "updated": 1793066714
         }
       },
@@ -1262,39 +1550,6 @@
             "type": "git",
             "url": "https://github.com/SeaOf0/dsh-redteam-model",
             "commit": "ce24bb25e35df8c8514e00e0d98f1a36d2e2a562"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-uumit-remote",
-      "title": {
-        "en": "dsh-uumit-remote"
-      },
-      "description": {
-        "en": "在手机或其他电脑上远程打开这台 DeepSeek Harness，支持扫码配对、授权访问和邀请分享。"
-      },
-      "homepage": "https://github.com/uumit-ai/dsh-uumit-remote",
-      "repository": {
-        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 902,
-          "updated": 1797910423
-        }
-      },
-      "versions": [
-        {
-          "version": "0.2.1",
-          "publishTimestamp": 1797910423,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/uumit-ai/dsh-uumit-remote",
-            "commit": "6cc6dc9540694d4e93d25582150ef6e72e82d8a5"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2"
           }
         }
       ]
@@ -1313,7 +1568,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 874,
+          "stars": 925,
           "updated": 1794993438
         }
       },
@@ -1330,31 +1585,130 @@
       ]
     },
     {
-      "name": "dsh-purge-safe",
+      "name": "google-trends-for-agent",
       "title": {
-        "en": "dsh-purge-safe"
+        "en": "google-trends-for-agent"
       },
       "description": {
-        "en": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「鸢码」。满血版本 + Super Agent 适配，面向 DSH 0.2.2-rc.5；优化提示词，降低拒绝率，提升稳定性。"
+        "en": "Search-interest signals for AI agents — an unofficial Google Trends client"
       },
-      "homepage": "https://github.com/CallMeGuLab/dsh-purge-safe",
+      "homepage": "https://github.com/meka-im/google-trends-for-agent",
       "repository": {
-        "url": "https://github.com/CallMeGuLab/dsh-purge-safe"
+        "url": "https://github.com/meka-im/google-trends-for-agent"
       },
       "metadata": {
         "sortKeys": {
-          "stars": 863,
-          "updated": 1795336624
+          "stars": 915,
+          "updated": 1798004621
         }
       },
       "versions": [
         {
-          "version": "2.0.2",
-          "publishTimestamp": 1795336624,
+          "version": "0.2.72",
+          "publishTimestamp": 1798004621,
           "source": {
             "type": "git",
-            "url": "https://github.com/CallMeGuLab/dsh-purge-safe",
-            "commit": "29bf73a962891cc2c543077572ebd70078897d69"
+            "url": "https://github.com/meka-im/google-trends-for-agent",
+            "commit": "6daed9a260f282baa765b8b5ee392672f2e8d4b7"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-see-now",
+      "title": {
+        "en": "dsh-see-now"
+      },
+      "description": {
+        "en": "Let DSH watch a live screen or camera feed: score every frame by how much the picture changed, keep only the ones that matter, and pack them into one image. · 让 AI 实时看见你的屏幕，只传「画面变了」的那几帧。"
+      },
+      "homepage": "https://github.com/SAOS-3624/dsh-see-now",
+      "repository": {
+        "url": "https://github.com/SAOS-3624/dsh-see-now"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 898,
+          "updated": 1797328561
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1797328561,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/SAOS-3624/dsh-see-now",
+            "commit": "87648964c10b3655137a4c29bc6e674d5d476ad1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-dl-server",
+      "title": {
+        "en": "dsh-download-server"
+      },
+      "description": {
+        "en": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness."
+      },
+      "homepage": "https://github.com/Jestions-dev/dsh-download-server",
+      "repository": {
+        "url": "https://github.com/Jestions-dev/dsh-download-server"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 881,
+          "updated": 1798178151
+        }
+      },
+      "versions": [
+        {
+          "version": "0.10.9",
+          "publishTimestamp": 1798178151,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jestions-dev/dsh-download-server",
+            "commit": "6204e53677fc7110ec89e4f7ec641e548c134a16"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-cost-meter",
+      "title": {
+        "en": "dsh-cost-meter"
+      },
+      "description": {
+        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 1,000 多条渠道与模型价格记录，支持自动匹配)、主流 Coding Plan 订阅额度查询与显示(含 TokenPlus、OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Coding Plan 与 Agent Plan 独立额度、千问 Token Plan 阿里云 AccessKey 查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (over 1,000 provider and model entries with auto-matching), Coding Plan quota queries & display for multiple providers (including TokenPlus, OpenKodo, Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and separate Volcano Ark Coding Plan and Agent Plan quotas, plus Qwen Token Plan via Alibaba Cloud AccessKey), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI."
+      },
+      "homepage": "https://github.com/Han-1413141/dsh-cost-meter",
+      "repository": {
+        "url": "https://github.com/Han-1413141/dsh-cost-meter"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 876,
+          "updated": 1798170527
+        }
+      },
+      "versions": [
+        {
+          "version": "1.9.126",
+          "publishTimestamp": 1798170527,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Han-1413141/dsh-cost-meter",
+            "commit": "4124babe216847bbb630074af13c36b32792986a"
+          },
+          "engines": {
+            "dsh": "*"
           }
         }
       ]
@@ -1397,31 +1751,31 @@
       ]
     },
     {
-      "name": "@zseven-w/dsh-game-studio",
+      "name": "@mnemon-dev/dsh-mnemon",
       "title": {
-        "en": "dsh-game-studio"
+        "en": "mnemon"
       },
       "description": {
-        "en": "Describe a small 2D/3D game in one sentence, playtest in headless Chrome, swap in AI art, export WeChat Mini Games (< 4 MB), and publish to GitHub Pages — for DeepSeek Harness, Codex, Claude Code, and Antigravity."
+        "en": "Install the full dsh-mnemon integration from the Mnemon repository."
       },
-      "homepage": "https://github.com/ZSeven-W/dsh-game-studio",
+      "homepage": "https://github.com/mnemon-dev/mnemon",
       "repository": {
-        "url": "https://github.com/ZSeven-W/dsh-game-studio"
+        "url": "https://github.com/mnemon-dev/mnemon"
       },
       "metadata": {
         "sortKeys": {
-          "stars": 847,
-          "updated": 1795276892
+          "stars": 805,
+          "updated": 1797795023
         }
       },
       "versions": [
         {
-          "version": "0.1.0-rc.6",
-          "publishTimestamp": 1795276892,
+          "version": "0.1.0",
+          "publishTimestamp": 1797795023,
           "source": {
             "type": "git",
-            "url": "https://github.com/ZSeven-W/dsh-game-studio",
-            "commit": "7d7630bfe1320327befb766501559893540ca782"
+            "url": "https://github.com/mnemon-dev/mnemon",
+            "commit": "556404e66b0532d25dd53c3b78de702820bbf90a"
           }
         }
       ]
@@ -1461,187 +1815,34 @@
       ]
     },
     {
-      "name": "dsh-cost-meter",
+      "name": "dsh-xdpool",
       "title": {
-        "en": "dsh-cost-meter"
+        "en": "dsh-xdpool"
       },
       "description": {
-        "en": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(16 家,含 WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Volcano Ark Coding Plan AK/SK 签名查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (built-in 170+ model-ID catalog with auto-matching), Coding Plan quota queries & display for 16 vendors (incl. WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and Volcano Ark Coding Plan via AK/SK signature), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI."
+        "en": "One DSH model pool for every free quota you have: merge all locally signed-in WorkBuddy accounts with auto-failover, sign in to 22 vendors by QR/web, aggregate 77 external vendors' keys, plus a usage dashboard, model routing, a local OpenAI-compatible gateway and a points-automation suite."
       },
-      "homepage": "https://github.com/Han-1413141/dsh-cost-meter",
+      "homepage": "https://github.com/XDTrees/dsh-xdpool",
       "repository": {
-        "url": "https://github.com/Han-1413141/dsh-cost-meter"
+        "url": "https://github.com/XDTrees/dsh-xdpool"
       },
       "metadata": {
         "sortKeys": {
-          "stars": 751,
-          "updated": 1795442261
+          "stars": 779,
+          "updated": 1798200867
         }
       },
       "versions": [
         {
-          "version": "1.9.86",
-          "publishTimestamp": 1795442261,
+          "version": "3.5.9",
+          "publishTimestamp": 1798200867,
           "source": {
             "type": "git",
-            "url": "https://github.com/Han-1413141/dsh-cost-meter",
-            "commit": "f78a472bd26fe767fc74b025df5f337dfa4ea5b8"
+            "url": "https://github.com/XDTrees/dsh-xdpool",
+            "commit": "2e20b566c0fd538be19ce12d3182023807582360"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-see-now",
-      "title": {
-        "en": "dsh-see-now"
-      },
-      "description": {
-        "en": "Let DSH watch a live screen or camera feed: score every frame by how much the picture changed, keep only the ones that matter, and pack them into one image. · 让 AI 实时看见你的屏幕，只传「画面变了」的那几帧。"
-      },
-      "homepage": "https://github.com/SAOS-3624/dsh-see-now",
-      "repository": {
-        "url": "https://github.com/SAOS-3624/dsh-see-now"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 751,
-          "updated": 1795434415
-        }
-      },
-      "versions": [
-        {
-          "version": "0.2.6",
-          "publishTimestamp": 1795434415,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/SAOS-3624/dsh-see-now",
-            "commit": "3818d18270e8dbe891758beec3a9a6db86ac66ed"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-synapse",
-      "title": {
-        "en": "dsh-synapse"
-      },
-      "description": {
-        "en": "A visual, non-linear conversation workspace plugin for DeepSeek Harness."
-      },
-      "homepage": "https://github.com/liangmianya/dsh-synapse",
-      "repository": {
-        "url": "https://github.com/liangmianya/dsh-synapse"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 747,
-          "updated": 1795447524
-        }
-      },
-      "versions": [
-        {
-          "version": "0.5.10",
-          "publishTimestamp": 1795447524,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/liangmianya/dsh-synapse",
-            "commit": "e809baa27ef078b7642948e773ad6423b1efc9a1"
-          }
-        }
-      ]
-    },
-    {
-      "name": "fujiang-armor",
-      "title": {
-        "en": "fujiang-dsh"
-      },
-      "description": {
-        "en": "富江破甲"
-      },
-      "homepage": "https://github.com/c3cvld7aag/fujiang-dsh",
-      "repository": {
-        "url": "https://github.com/c3cvld7aag/fujiang-dsh"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 746,
-          "updated": 1791044987
-        }
-      },
-      "versions": [
-        {
-          "version": "0.4.3",
-          "publishTimestamp": 1791044987,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/c3cvld7aag/fujiang-dsh",
-            "commit": "ab86ddcd169f0f13bc74923b6ed95eda55224931"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@model-go/dsh-modelgo-provider",
-      "title": {
-        "en": "dsh-modelgo-provider"
-      },
-      "description": {
-        "en": "ModelGo model provider for DeepSeek Harness: ModelGo models in the model picker, with the key set on the plugin page or in Settings → Models and models read from the site's /v1/models."
-      },
-      "homepage": "https://github.com/modelgo/dsh-modelgo-provider",
-      "repository": {
-        "url": "https://github.com/modelgo/dsh-modelgo-provider"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 742,
-          "updated": 1797570067
-        }
-      },
-      "versions": [
-        {
-          "version": "0.5.0",
-          "publishTimestamp": 1797570067,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/modelgo/dsh-modelgo-provider",
-            "commit": "d407626dfeaab64c592c78667b0f0772f39968e9"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@mnemon-dev/dsh-mnemon",
-      "title": {
-        "en": "mnemon"
-      },
-      "description": {
-        "en": "Install the full dsh-mnemon integration from the Mnemon repository."
-      },
-      "homepage": "https://github.com/mnemon-dev/mnemon",
-      "repository": {
-        "url": "https://github.com/mnemon-dev/mnemon"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 737,
-          "updated": 1795439479
-        }
-      },
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1795439479,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/mnemon-dev/mnemon",
-            "commit": "d739477aba3a5425d14e8a4a785cccd70ad9dedf"
+            "dsh": ">=0.1.5-rc.1 <0.3.0"
           }
         }
       ]
@@ -1714,6 +1915,69 @@
       ]
     },
     {
+      "name": "@tencent-connect/dsh-qqbot",
+      "title": {
+        "en": "dsh-qqbot"
+      },
+      "description": {
+        "en": "在 QQ 私聊和群聊里直接对话 DeepSeek Harness。 Chat with DeepSeek Harness in QQ private and group chats."
+      },
+      "homepage": "https://github.com/tencent-connect/dsh-qqbot",
+      "repository": {
+        "url": "https://github.com/tencent-connect/dsh-qqbot"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 697,
+          "updated": 1797605156
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.6",
+          "publishTimestamp": 1797605156,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/tencent-connect/dsh-qqbot",
+            "commit": "0f84f1f5610cfae8a24ea3c9ac2a280ac8e762a7"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-world",
+      "title": {
+        "en": "dsh-world"
+      },
+      "description": {
+        "en": "Cross-session memory, persona and life routines for DSH, with a world console, tool-free compaction, native QQ and Windows WeChat messaging, group history and quoted replies"
+      },
+      "homepage": "https://github.com/chenkezhen480/dsh-world",
+      "repository": {
+        "url": "https://github.com/chenkezhen480/dsh-world"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 692,
+          "updated": 1798201726
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.6",
+          "publishTimestamp": 1798201726,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/chenkezhen480/dsh-world",
+            "commit": "3ad174d816d507667aa0e4ffeeb2e37333521cf9"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "graph-memory",
       "title": {
         "en": "graph-memory"
@@ -1727,18 +1991,54 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 680,
-          "updated": 1790815549
+          "stars": 685,
+          "updated": 1797207213
         }
       },
       "versions": [
         {
-          "version": "1.6.0-beta.17",
-          "publishTimestamp": 1790815549,
+          "version": "1.6.0",
+          "publishTimestamp": 1797207213,
           "source": {
             "type": "git",
             "url": "https://github.com/adoresever/graph-memory",
-            "commit": "5841b1987c3967998818764c9d4238add5f3aa7c"
+            "commit": "82cc972102908666c4ed1a6141a0b2498c78c40f"
+          },
+          "engines": {
+            "dsh": ">=0.1.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-ego-browser",
+      "title": {
+        "en": "dsh-ego-browser"
+      },
+      "description": {
+        "en": "Agent 浏览器：把浏览器自动化封装为 38 个 ego_* 结构化工具，内置 ego-lite 运行时；右侧栏实时观察窗（实时画面 + 鼠标交互 + 下载捕获 + 人机验证提醒），支持 Chrome 登录态导入与 TUI/无头环境。"
+      },
+      "homepage": "https://github.com/omdsh-dev/dsh-ego-browser",
+      "repository": {
+        "url": "https://github.com/omdsh-dev/dsh-ego-browser"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 665,
+          "updated": 1798117375
+        }
+      },
+      "versions": [
+        {
+          "version": "0.18.0",
+          "publishTimestamp": 1798117375,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/omdsh-dev/dsh-ego-browser",
+            "commit": "c6b72aad1409a2b8b0912fc7f7f1b69b0697f212"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1"
           }
         }
       ]
@@ -1769,36 +2069,6 @@
             "type": "git",
             "url": "https://github.com/QCYTSN/dsh-dafeiyu",
             "commit": "084323845ab82b68d5388d5c638bec09d8544a8a"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@tencent-connect/dsh-qqbot",
-      "title": {
-        "en": "dsh-qqbot"
-      },
-      "description": {
-        "en": "在 QQ 私聊和群聊里直接对话 DeepSeek Harness。 Chat with DeepSeek Harness in QQ private and group chats."
-      },
-      "homepage": "https://github.com/tencent-connect/dsh-qqbot",
-      "repository": {
-        "url": "https://github.com/tencent-connect/dsh-qqbot"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 625,
-          "updated": 1795355877
-        }
-      },
-      "versions": [
-        {
-          "version": "0.5.5",
-          "publishTimestamp": 1795355877,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/tencent-connect/dsh-qqbot",
-            "commit": "63abb82b4f5050e87dda8918f88f02e8f8220834"
           }
         }
       ]
@@ -1840,72 +2110,6 @@
       ]
     },
     {
-      "name": "dsh-xdpool",
-      "title": {
-        "en": "dsh-xdpool"
-      },
-      "description": {
-        "en": "One DSH model pool for every free quota you have: merge all locally signed-in WorkBuddy accounts with auto-failover, sign in to 22 vendors by QR/web, aggregate 77 external vendors' keys, plus a usage dashboard, model routing, a local OpenAI-compatible gateway and a points-automation suite."
-      },
-      "homepage": "https://github.com/XDTrees/dsh-xdpool",
-      "repository": {
-        "url": "https://github.com/XDTrees/dsh-xdpool"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 604,
-          "updated": 1795432561
-        }
-      },
-      "versions": [
-        {
-          "version": "3.0.6",
-          "publishTimestamp": 1795432561,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/XDTrees/dsh-xdpool",
-            "commit": "4a86b4c080318618dfcd65265bd13ee00cb7b05c"
-          },
-          "engines": {
-            "dsh": ">=0.1.5-rc.1 <0.3.0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-dl-server",
-      "title": {
-        "en": "dsh-download-server"
-      },
-      "description": {
-        "en": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness."
-      },
-      "homepage": "https://github.com/Jestions-dev/dsh-download-server",
-      "repository": {
-        "url": "https://github.com/Jestions-dev/dsh-download-server"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 603,
-          "updated": 1797077018
-        }
-      },
-      "versions": [
-        {
-          "version": "0.10.2",
-          "publishTimestamp": 1797077018,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Jestions-dev/dsh-download-server",
-            "commit": "26aae1135d0ab1e1f467bdcfedcafd7e70a1ca5c"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-marktext",
       "title": {
         "en": "dsh-marktext"
@@ -1931,72 +2135,6 @@
             "type": "git",
             "url": "https://github.com/Roland0511/dsh-marktext",
             "commit": "328ae10a1fd8c0a5001d2f05e5456328ed7bdf74"
-          }
-        }
-      ]
-    },
-    {
-      "name": "google-trends-for-agent",
-      "title": {
-        "en": "google-trends-for-agent"
-      },
-      "description": {
-        "en": "Search-interest signals for AI agents — an unofficial Google Trends client"
-      },
-      "homepage": "https://github.com/meka-im/google-trends-for-agent",
-      "repository": {
-        "url": "https://github.com/meka-im/google-trends-for-agent"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 584,
-          "updated": 1796770304
-        }
-      },
-      "versions": [
-        {
-          "version": "0.2.69",
-          "publishTimestamp": 1796770304,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/meka-im/google-trends-for-agent",
-            "commit": "2ec04637cff7e8a46e451011b037b259b49b048d"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.3 <0.3.0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-world",
-      "title": {
-        "en": "dsh-world"
-      },
-      "description": {
-        "en": "Cross-session memory, persona and life routines for DSH, with a world console, tool-free compaction, native QQ and Windows WeChat messaging, group history and quoted replies"
-      },
-      "homepage": "https://github.com/chenkezhen480/dsh-world",
-      "repository": {
-        "url": "https://github.com/chenkezhen480/dsh-world"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 576,
-          "updated": 1796289335
-        }
-      },
-      "versions": [
-        {
-          "version": "0.8.7",
-          "publishTimestamp": 1796289335,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/chenkezhen480/dsh-world",
-            "commit": "8b5d85bd12681c0b7a27543c0cd9c3143c3c486c"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0"
           }
         }
       ]
@@ -2062,69 +2200,6 @@
             "type": "npm"
           },
           "engines": {}
-        }
-      ]
-    },
-    {
-      "name": "dsh-ego-browser",
-      "title": {
-        "en": "dsh-ego-browser"
-      },
-      "description": {
-        "en": "Agent 浏览器：把浏览器自动化封装为 34 个 ego_* 结构化工具，内置 ego-lite 运行时；右侧栏实时观察窗（实时画面 + 鼠标交互 + 下载捕获 + 人机验证提醒），支持 Chrome 登录态导入与 TUI/无头环境。"
-      },
-      "homepage": "https://github.com/omdsh-dev/dsh-ego-browser",
-      "repository": {
-        "url": "https://github.com/omdsh-dev/dsh-ego-browser"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 569,
-          "updated": 1795434216
-        }
-      },
-      "versions": [
-        {
-          "version": "0.15.2",
-          "publishTimestamp": 1795434216,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/omdsh-dev/dsh-ego-browser",
-            "commit": "77b4756e4681be0a806808a329e85211f774f41d"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-mobile-plugin",
-      "title": {
-        "en": "dsh-mobile-plugin"
-      },
-      "description": {
-        "en": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x, peers resolved by the host)"
-      },
-      "homepage": "https://github.com/WNLUO/dsh-mobile-plugin",
-      "repository": {
-        "url": "https://github.com/WNLUO/dsh-mobile-plugin"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 566,
-          "updated": 1796227884
-        }
-      },
-      "versions": [
-        {
-          "version": "0.5.156",
-          "publishTimestamp": 1796227884,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/WNLUO/dsh-mobile-plugin",
-            "commit": "1a77bdbc1a8b45453805f370ff84c4113c52e55e"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-0"
-          }
         }
       ]
     },
@@ -2220,39 +2295,6 @@
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-qwen-studio",
-      "title": {
-        "en": "DSH-Spicy"
-      },
-      "description": {
-        "en": "完美适配 purge 的 nsfw content creation 插件"
-      },
-      "homepage": "https://github.com/kingcharleslzy-ai/DSH-Spicy",
-      "repository": {
-        "url": "https://github.com/kingcharleslzy-ai/DSH-Spicy"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 540,
-          "updated": 1794596232
-        }
-      },
-      "versions": [
-        {
-          "version": "3.1.3",
-          "publishTimestamp": 1794596232,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/kingcharleslzy-ai/DSH-Spicy",
-            "commit": "c7505df04c042eff60e54d035242b3719f46c094"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1"
           }
         }
       ]
