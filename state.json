@@ -1,16 +1,16 @@
 {
-  "builtAt": "2026-12-26T07:57:18.059Z",
-  "durationMs": 32136,
+  "builtAt": "2026-12-26T18:32:07.641Z",
+  "durationMs": 21815,
   "total": 3371,
   "npm": 3314,
   "git": 57,
   "base": 3315,
-  "discovered": 77,
+  "discovered": 76,
   "curated": 7,
-  "skipped": 72,
+  "skipped": 73,
   "errors": 51,
   "attempted": 200,
   "retained": 12,
-  "bytes": 4281223,
-  "sha256": "6091d80bcfd4bb93510b777f6ddf2bee43bc7fc73a138448f7e810cc0cf67396"
+  "bytes": 4281224,
+  "sha256": "49317afefd3974dd985fc6720990df3e45573351fe81e86c772808cd07069368"
 }

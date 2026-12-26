@@ -251,7 +251,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 41271,
+          "stars": 41303,
           "updated": 1798189835
         }
       },
@@ -281,7 +281,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 32853,
+          "stars": 32870,
           "updated": 1798167199
         }
       },
@@ -346,18 +346,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 22040,
-          "updated": 1798266641
+          "stars": 22178,
+          "updated": 1798298388
         }
       },
       "versions": [
         {
           "version": "1.9.0",
-          "publishTimestamp": 1798266641,
+          "publishTimestamp": 1798298388,
           "source": {
             "type": "git",
             "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-            "commit": "2e18ee86b2319acab9ca31f47baefde80a12d704"
+            "commit": "5c033b981c8300a54179dbbe58765e4d5abd9338"
           }
         }
       ]
@@ -446,18 +446,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 11298,
-          "updated": 1798268543
+          "stars": 11310,
+          "updated": 1798293542
         }
       },
       "versions": [
         {
           "version": "0.33.0",
-          "publishTimestamp": 1798268543,
+          "publishTimestamp": 1798293542,
           "source": {
             "type": "git",
             "url": "https://github.com/superdesigndev/treg",
-            "commit": "413d7c3fc80df0002818c91011b520984ae5324d"
+            "commit": "386dab029452839b0aae0a13ca57d46143e3aa96"
           }
         }
       ]
@@ -476,7 +476,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 10835,
+          "stars": 10910,
           "updated": 1798271125
         }
       },
@@ -509,18 +509,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 9959,
-          "updated": 1798262599
+          "stars": 10077,
+          "updated": 1798300294
         }
       },
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1798262599,
+          "publishTimestamp": 1798300294,
           "source": {
             "type": "git",
             "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-            "commit": "37ee2d690fa77baa732ebc6daa8e8fe3b3090eea"
+            "commit": "34b7ad35d6720ff07f96c878fab83cf2f52150c2"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.4 <0.4.0"
@@ -575,7 +575,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7543,
+          "stars": 7555,
           "updated": 1791870646
         }
       },
@@ -605,7 +605,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7118,
+          "stars": 7126,
           "updated": 1798113915
         }
       },
@@ -635,7 +635,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 6563,
+          "stars": 6572,
           "updated": 1798262208
         }
       },
@@ -703,7 +703,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 3353,
+          "stars": 3367,
           "updated": 1797927173
         }
       },
@@ -770,14 +770,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2620,
-          "updated": 1798256968
+          "stars": 2623,
+          "updated": 1798306196
         }
       },
       "versions": [
         {
           "version": "3.1.0-alpha.2.1",
-          "publishTimestamp": 1798256968,
+          "publishTimestamp": 1798306196,
           "source": {
             "type": "git",
             "url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
@@ -800,7 +800,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2611,
+          "stars": 2612,
           "updated": 1797994447
         }
       },
@@ -866,7 +866,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2448,
+          "stars": 2449,
           "updated": 1797934434
         }
       },
@@ -960,7 +960,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2007,
+          "stars": 2008,
           "updated": 1797270131
         }
       },
@@ -993,7 +993,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1832,
+          "stars": 1840,
           "updated": 1796115747
         }
       },
@@ -1023,14 +1023,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1682,
-          "updated": 1798264431
+          "stars": 1685,
+          "updated": 1798302672
         }
       },
       "versions": [
         {
           "version": "1.27.0",
-          "publishTimestamp": 1798264431,
+          "publishTimestamp": 1798302672,
           "source": {
             "type": "git",
             "url": "https://github.com/zhoushoujianwork/easyeda-agent",
@@ -1086,7 +1086,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1408,
+          "stars": 1417,
           "updated": 1797597653
         }
       },
@@ -1151,18 +1151,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1336,
-          "updated": 1798265744
+          "stars": 1337,
+          "updated": 1798295694
         }
       },
       "versions": [
         {
           "version": "3.8.0",
-          "publishTimestamp": 1798265744,
+          "publishTimestamp": 1798295694,
           "source": {
             "type": "git",
             "url": "https://github.com/ysr666/dsh-vision-router",
-            "commit": "48fd4813cb5eb5533728ae61bc18cd3ef3e16b67"
+            "commit": "90ea13e3fd6a3a1d7d61dc2c456e5367f230f603"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.5 <0.3.1-0 || =0.4.0-alpha.1"
@@ -1184,7 +1184,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1330,
+          "stars": 1334,
           "updated": 1797439729
         }
       },
@@ -1214,7 +1214,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1311,
+          "stars": 1310,
           "updated": 1796016590
         }
       },
@@ -1267,6 +1267,39 @@
       ]
     },
     {
+      "name": "@model-go/dsh-modelgo-provider",
+      "title": {
+        "en": "dsh-modelgo-provider"
+      },
+      "description": {
+        "en": "ModelGo model provider for DeepSeek Harness: ModelGo models in the model picker, with the key set on the plugin page or in Settings → Models and models read from the site's /v1/models."
+      },
+      "homepage": "https://github.com/modelgo/dsh-modelgo-provider",
+      "repository": {
+        "url": "https://github.com/modelgo/dsh-modelgo-provider"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1212,
+          "updated": 1798294144
+        }
+      },
+      "versions": [
+        {
+          "version": "0.14.0",
+          "publishTimestamp": 1798294144,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/modelgo/dsh-modelgo-provider",
+            "commit": "058a6bb920f0ea4179030ff5a0c18680d0cfdb9c"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-qwen-studio",
       "title": {
         "en": "DSH-Spicy"
@@ -1280,7 +1313,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1210,
+          "stars": 1211,
           "updated": 1794596232
         }
       },
@@ -1313,7 +1346,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1202,
+          "stars": 1206,
           "updated": 1787289803
         }
       },
@@ -1325,39 +1358,6 @@
             "type": "git",
             "url": "https://github.com/superdesigndev/superdesign-skill",
             "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@model-go/dsh-modelgo-provider",
-      "title": {
-        "en": "dsh-modelgo-provider"
-      },
-      "description": {
-        "en": "ModelGo model provider for DeepSeek Harness: ModelGo models in the model picker, with the key set on the plugin page or in Settings → Models and models read from the site's /v1/models."
-      },
-      "homepage": "https://github.com/modelgo/dsh-modelgo-provider",
-      "repository": {
-        "url": "https://github.com/modelgo/dsh-modelgo-provider"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 1185,
-          "updated": 1798271678
-        }
-      },
-      "versions": [
-        {
-          "version": "0.14.0",
-          "publishTimestamp": 1798271678,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/modelgo/dsh-modelgo-provider",
-            "commit": "62f169e8e71263fb6beec7bd3a263e99c2406801"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0"
           }
         }
       ]
@@ -1376,18 +1376,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1122,
-          "updated": 1798269920
+          "stars": 1129,
+          "updated": 1798308737
         }
       },
       "versions": [
         {
           "version": "0.5.223",
-          "publishTimestamp": 1798269920,
+          "publishTimestamp": 1798308737,
           "source": {
             "type": "git",
             "url": "https://github.com/WNLUO/dsh-mobile-plugin",
-            "commit": "fcf382a08a035fab06a122bc221b77b3104e8551"
+            "commit": "8f86dcffc4792ab944b2c17832f0b4bafd6ef0e8"
           },
           "engines": {
             "dsh": ">=0.2.0-0 || ^0.3.0-0 || ^0.4.0-alpha.1 || ^0.4.0-0"
@@ -1511,7 +1511,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1036,
+          "stars": 1037,
           "updated": 1791044987
         }
       },
@@ -1601,18 +1601,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 945,
-          "updated": 1798265253
+          "stars": 960,
+          "updated": 1798289154
         }
       },
       "versions": [
         {
           "version": "0.2.72",
-          "publishTimestamp": 1798265253,
+          "publishTimestamp": 1798289154,
           "source": {
             "type": "git",
             "url": "https://github.com/meka-im/google-trends-for-agent",
-            "commit": "8f8865899dbdbdbc8e6b93f5745a0188a0ffc1f9"
+            "commit": "1ed626851e09e243a5d3af8c631e2370d2dc6a3b"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3 <0.3.0"
@@ -1665,17 +1665,17 @@
       "metadata": {
         "sortKeys": {
           "stars": 899,
-          "updated": 1797328561
+          "updated": 1798281840
         }
       },
       "versions": [
         {
           "version": "0.4.2",
-          "publishTimestamp": 1797328561,
+          "publishTimestamp": 1798281840,
           "source": {
             "type": "git",
             "url": "https://github.com/SAOS-3624/dsh-see-now",
-            "commit": "87648964c10b3655137a4c29bc6e674d5d476ad1"
+            "commit": "ea6b405324dcaa970bc426a6e11b841f00842575"
           }
         }
       ]
@@ -1694,7 +1694,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 881,
+          "stars": 882,
           "updated": 1798178151
         }
       },
@@ -1728,17 +1728,17 @@
       "metadata": {
         "sortKeys": {
           "stars": 877,
-          "updated": 1798268532
+          "updated": 1798276354
         }
       },
       "versions": [
         {
           "version": "1.9.129",
-          "publishTimestamp": 1798268532,
+          "publishTimestamp": 1798276354,
           "source": {
             "type": "git",
             "url": "https://github.com/Han-1413141/dsh-cost-meter",
-            "commit": "ae4f1e98807e6e9b3ba7de8e721ba435aec43a31"
+            "commit": "6a3bbf437e4d4c4f405efdfcbfef1366e9632c03"
           },
           "engines": {
             "dsh": "*"
@@ -1862,17 +1862,17 @@
       "metadata": {
         "sortKeys": {
           "stars": 781,
-          "updated": 1798263522
+          "updated": 1798306473
         }
       },
       "versions": [
         {
-          "version": "3.5.9",
-          "publishTimestamp": 1798263522,
+          "version": "3.6.0",
+          "publishTimestamp": 1798306473,
           "source": {
             "type": "git",
             "url": "https://github.com/XDTrees/dsh-xdpool",
-            "commit": "2e20b566c0fd538be19ce12d3182023807582360"
+            "commit": "a78813655a1fc67de83f7049b6e1d4a98c96ffaa"
           },
           "engines": {
             "dsh": ">=0.1.5-rc.1 <0.3.0"
@@ -1961,7 +1961,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 700,
+          "stars": 699,
           "updated": 1797605156
         }
       },
@@ -1991,7 +1991,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 694,
+          "stars": 696,
           "updated": 1798220964
         }
       },
@@ -2057,7 +2057,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 666,
+          "stars": 667,
           "updated": 1798117375
         }
       },
