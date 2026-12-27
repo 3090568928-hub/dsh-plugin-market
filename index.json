@@ -251,7 +251,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 41329,
+          "stars": 41403,
           "updated": 1798189835
         }
       },
@@ -281,18 +281,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 32887,
-          "updated": 1798167199
+          "stars": 32908,
+          "updated": 1798362998
         }
       },
       "versions": [
         {
           "version": "4.1.0",
-          "publishTimestamp": 1798167199,
+          "publishTimestamp": 1798362998,
           "source": {
             "type": "git",
             "url": "https://github.com/alchaincyf/huashu-design",
-            "commit": "a2a4e94041c445cf87ff3d1d316c40c10178c305"
+            "commit": "ba83cc2e3b6554b353edda6bc1cf2254a1c697f7"
           }
         }
       ]
@@ -346,18 +346,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 22270,
-          "updated": 1798355196
+          "stars": 22400,
+          "updated": 1798384963
         }
       },
       "versions": [
         {
           "version": "1.9.2",
-          "publishTimestamp": 1798355196,
+          "publishTimestamp": 1798384963,
           "source": {
             "type": "git",
             "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-            "commit": "5195375f81a4f1f180877abad498dd25e4906961"
+            "commit": "43fd67d4a0cc66f58623fbff86497cde4b31c2db"
           }
         }
       ]
@@ -446,18 +446,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 11318,
-          "updated": 1798356804
+          "stars": 11329,
+          "updated": 1798382971
         }
       },
       "versions": [
         {
           "version": "0.33.0",
-          "publishTimestamp": 1798356804,
+          "publishTimestamp": 1798382971,
           "source": {
             "type": "git",
             "url": "https://github.com/superdesigndev/treg",
-            "commit": "c399eaf2ed5a2c2b840ed22636d10dbd84a03805"
+            "commit": "795a97558089c4bffd59643edee7df56c0043cdd"
           }
         }
       ]
@@ -476,7 +476,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 10976,
+          "stars": 11101,
           "updated": 1798353307
         }
       },
@@ -509,7 +509,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 10332,
+          "stars": 10733,
           "updated": 1798349000
         }
       },
@@ -575,7 +575,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7566,
+          "stars": 7584,
           "updated": 1791870646
         }
       },
@@ -605,7 +605,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7129,
+          "stars": 7138,
           "updated": 1798113915
         }
       },
@@ -635,18 +635,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 6579,
-          "updated": 1798357911
+          "stars": 6593,
+          "updated": 1798375453
         }
       },
       "versions": [
         {
           "version": "0.5.11",
-          "publishTimestamp": 1798357911,
+          "publishTimestamp": 1798375453,
           "source": {
             "type": "git",
             "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "0fd4e8b5c8d8382f5a3e21ae55f29af2eb00d529"
+            "commit": "671f23311b8527b819b81a78465b3433b36fe66e"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.3.1-0"
@@ -703,7 +703,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 3374,
+          "stars": 3385,
           "updated": 1797927173
         }
       },
@@ -757,6 +757,39 @@
       ]
     },
     {
+      "name": "dsh-uumit-remote",
+      "title": {
+        "en": "dsh-uumit-remote"
+      },
+      "description": {
+        "en": "用手机或其他电脑，远程控制这台电脑上的 DeepSeek Harness（DSH）。在 DSH 侧栏点「远程访问」，微信扫码确认后即可连接；还能邀请指定的人访问，授权可随时撤销。"
+      },
+      "homepage": "https://github.com/uumit-ai/dsh-uumit-remote",
+      "repository": {
+        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 2801,
+          "updated": 1798190925
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.6",
+          "publishTimestamp": 1798190925,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/uumit-ai/dsh-uumit-remote",
+            "commit": "3a8b7034174709eb22cf459f5116ad2cc663e4ce"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-blender-plugin",
       "title": {
         "en": "dsh-blender-plugin"
@@ -770,14 +803,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2625,
-          "updated": 1798357983
+          "stars": 2630,
+          "updated": 1798386256
         }
       },
       "versions": [
         {
           "version": "3.1.0-alpha.2.1",
-          "publishTimestamp": 1798357983,
+          "publishTimestamp": 1798386256,
           "source": {
             "type": "git",
             "url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
@@ -800,14 +833,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2612,
-          "updated": 1797994447
+          "stars": 2613,
+          "updated": 1798370537
         }
       },
       "versions": [
         {
           "version": "0.2.46",
-          "publishTimestamp": 1797994447,
+          "publishTimestamp": 1798370537,
           "source": {
             "type": "git",
             "url": "https://github.com/oneclickvirt/ecs",
@@ -815,39 +848,6 @@
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-uumit-remote",
-      "title": {
-        "en": "dsh-uumit-remote"
-      },
-      "description": {
-        "en": "用手机或其他电脑，远程控制这台电脑上的 DeepSeek Harness（DSH）。在 DSH 侧栏点「远程访问」，微信扫码确认后即可连接；还能邀请指定的人访问，授权可随时撤销。"
-      },
-      "homepage": "https://github.com/uumit-ai/dsh-uumit-remote",
-      "repository": {
-        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 2567,
-          "updated": 1798190925
-        }
-      },
-      "versions": [
-        {
-          "version": "0.2.6",
-          "publishTimestamp": 1798190925,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/uumit-ai/dsh-uumit-remote",
-            "commit": "3a8b7034174709eb22cf459f5116ad2cc663e4ce"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2"
           }
         }
       ]
@@ -866,7 +866,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2451,
+          "stars": 2455,
           "updated": 1797934434
         }
       },
@@ -896,7 +896,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2223,
+          "stars": 2225,
           "updated": 1796500990
         }
       },
@@ -960,7 +960,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2008,
+          "stars": 2014,
           "updated": 1797270131
         }
       },
@@ -993,7 +993,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1845,
+          "stars": 1850,
           "updated": 1796115747
         }
       },
@@ -1023,18 +1023,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1689,
-          "updated": 1798345669
+          "stars": 1697,
+          "updated": 1798388138
         }
       },
       "versions": [
         {
           "version": "1.27.0",
-          "publishTimestamp": 1798345669,
+          "publishTimestamp": 1798388138,
           "source": {
             "type": "git",
             "url": "https://github.com/zhoushoujianwork/easyeda-agent",
-            "commit": "add9e801a3351d8d56f85c3bb6a3749bca8f22c3"
+            "commit": "cff9d75db1087ef217d785085cff50327ec8ac70"
           }
         }
       ]
@@ -1086,7 +1086,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1420,
+          "stars": 1427,
           "updated": 1797597653
         }
       },
@@ -1138,39 +1138,6 @@
       ]
     },
     {
-      "name": "dsh-vision-router",
-      "title": {
-        "en": "dsh-vision-router"
-      },
-      "description": {
-        "en": "Eyes for text-only DeepSeek Harness agents: built-in free vision chain + pixel-level tools. Remote vision providers, including the default free fallback, receive image content unless strict local-only use is configured."
-      },
-      "homepage": "https://github.com/ysr666/dsh-vision-router",
-      "repository": {
-        "url": "https://github.com/ysr666/dsh-vision-router"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 1338,
-          "updated": 1798295694
-        }
-      },
-      "versions": [
-        {
-          "version": "3.8.1",
-          "publishTimestamp": 1798295694,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/ysr666/dsh-vision-router",
-            "commit": "90ea13e3fd6a3a1d7d61dc2c456e5367f230f603"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.5 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
-          }
-        }
-      ]
-    },
-    {
       "name": "@zseven-w/dsh-game-studio",
       "title": {
         "en": "dsh-game-studio"
@@ -1184,7 +1151,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1337,
+          "stars": 1344,
           "updated": 1797439729
         }
       },
@@ -1214,7 +1181,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1328,
+          "stars": 1340,
           "updated": 1798294144
         }
       },
@@ -1229,6 +1196,39 @@
           },
           "engines": {
             "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-vision-router",
+      "title": {
+        "en": "dsh-vision-router"
+      },
+      "description": {
+        "en": "Eyes for text-only DeepSeek Harness agents: built-in free vision chain + pixel-level tools. Remote vision providers, including the default free fallback, receive image content unless strict local-only use is configured."
+      },
+      "homepage": "https://github.com/ysr666/dsh-vision-router",
+      "repository": {
+        "url": "https://github.com/ysr666/dsh-vision-router"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1339,
+          "updated": 1798393826
+        }
+      },
+      "versions": [
+        {
+          "version": "3.8.1",
+          "publishTimestamp": 1798393826,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ysr666/dsh-vision-router",
+            "commit": "71c65091f761a898d642cffb45d2846efd6185c2"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
           }
         }
       ]
@@ -1280,7 +1280,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1229,
+          "stars": 1233,
           "updated": 1798189831
         }
       },
@@ -1313,7 +1313,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1213,
+          "stars": 1214,
           "updated": 1794596232
         }
       },
@@ -1346,7 +1346,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1207,
+          "stars": 1210,
           "updated": 1787289803
         }
       },
@@ -1376,18 +1376,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1137,
-          "updated": 1798349647
+          "stars": 1151,
+          "updated": 1798393304
         }
       },
       "versions": [
         {
           "version": "0.5.226",
-          "publishTimestamp": 1798349647,
+          "publishTimestamp": 1798393304,
           "source": {
             "type": "git",
             "url": "https://github.com/WNLUO/dsh-mobile-plugin",
-            "commit": "eae17ed12c65493b44b1493cbd1f840ce6a809ce"
+            "commit": "1427125fca52a83c162b580d5259cdb2044f70d8"
           },
           "engines": {
             "dsh": ">=0.2.0-0 || ^0.3.0-0 || ^0.4.0-alpha.1 || ^0.4.0-0"
@@ -1465,6 +1465,36 @@
       ]
     },
     {
+      "name": "fujiang-armor",
+      "title": {
+        "en": "fujiang-dsh"
+      },
+      "description": {
+        "en": "富江破甲"
+      },
+      "homepage": "https://github.com/c3cvld7aag/fujiang-dsh",
+      "repository": {
+        "url": "https://github.com/c3cvld7aag/fujiang-dsh"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1046,
+          "updated": 1791044987
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.3",
+          "publishTimestamp": 1791044987,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/c3cvld7aag/fujiang-dsh",
+            "commit": "ab86ddcd169f0f13bc74923b6ed95eda55224931"
+          }
+        }
+      ]
+    },
+    {
       "name": "@ljwei-stak/dsh-model-route-bot",
       "title": {
         "en": "dsh-model-router"
@@ -1498,36 +1528,6 @@
       ]
     },
     {
-      "name": "fujiang-armor",
-      "title": {
-        "en": "fujiang-dsh"
-      },
-      "description": {
-        "en": "富江破甲"
-      },
-      "homepage": "https://github.com/c3cvld7aag/fujiang-dsh",
-      "repository": {
-        "url": "https://github.com/c3cvld7aag/fujiang-dsh"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 1038,
-          "updated": 1791044987
-        }
-      },
-      "versions": [
-        {
-          "version": "0.4.3",
-          "publishTimestamp": 1791044987,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/c3cvld7aag/fujiang-dsh",
-            "commit": "ab86ddcd169f0f13bc74923b6ed95eda55224931"
-          }
-        }
-      ]
-    },
-    {
       "name": "google-trends-for-agent",
       "title": {
         "en": "google-trends-for-agent"
@@ -1541,7 +1541,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 985,
+          "stars": 1005,
           "updated": 1798343261
         }
       },
@@ -1604,7 +1604,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 969,
+          "stars": 970,
           "updated": 1793066714
         }
       },
@@ -1664,7 +1664,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 898,
+          "stars": 900,
           "updated": 1798281840
         }
       },
@@ -1694,7 +1694,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 882,
+          "stars": 884,
           "updated": 1798356008
         }
       },
@@ -1727,18 +1727,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 876,
-          "updated": 1798346382
+          "stars": 877,
+          "updated": 1798387603
         }
       },
       "versions": [
         {
           "version": "1.9.131",
-          "publishTimestamp": 1798346382,
+          "publishTimestamp": 1798387603,
           "source": {
             "type": "git",
             "url": "https://github.com/Han-1413141/dsh-cost-meter",
-            "commit": "621951e8089566207640eb630570eadd556b0684"
+            "commit": "8305a742de73e30112ae58b5cdceaf7a374a3651"
           },
           "engines": {
             "dsh": "*"
@@ -1861,14 +1861,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 785,
-          "updated": 1798353915
+          "stars": 786,
+          "updated": 1798394275
         }
       },
       "versions": [
         {
           "version": "3.7.0",
-          "publishTimestamp": 1798353915,
+          "publishTimestamp": 1798394275,
           "source": {
             "type": "git",
             "url": "https://github.com/XDTrees/dsh-xdpool",
@@ -1961,7 +1961,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 699,
+          "stars": 701,
           "updated": 1797605156
         }
       },
@@ -1991,14 +1991,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 697,
-          "updated": 1798220964
+          "stars": 700,
+          "updated": 1798358660
         }
       },
       "versions": [
         {
           "version": "0.9.7",
-          "publishTimestamp": 1798220964,
+          "publishTimestamp": 1798358660,
           "source": {
             "type": "git",
             "url": "https://github.com/chenkezhen480/dsh-world",
@@ -2044,6 +2044,36 @@
       ]
     },
     {
+      "name": "dsh-marktext",
+      "title": {
+        "en": "dsh-marktext"
+      },
+      "description": {
+        "en": "MarkText (muya) WYSIWYG Markdown editor in the DeepSeek Harness right sidebar: open .md files, edit them as rendered documents, save back with a version guard."
+      },
+      "homepage": "https://github.com/Roland0511/dsh-marktext",
+      "repository": {
+        "url": "https://github.com/Roland0511/dsh-marktext"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 678,
+          "updated": 1798165204
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.20",
+          "publishTimestamp": 1798165204,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Roland0511/dsh-marktext",
+            "commit": "74d959b94cb0ba71e05c268d991e6d7270100c92"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-ego-browser",
       "title": {
         "en": "dsh-ego-browser"
@@ -2057,7 +2087,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 671,
+          "stars": 672,
           "updated": 1798117375
         }
       },
@@ -2138,36 +2168,6 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0-0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-marktext",
-      "title": {
-        "en": "dsh-marktext"
-      },
-      "description": {
-        "en": "MarkText (muya) WYSIWYG Markdown editor in the DeepSeek Harness right sidebar: open .md files, edit them as rendered documents, save back with a version guard."
-      },
-      "homepage": "https://github.com/Roland0511/dsh-marktext",
-      "repository": {
-        "url": "https://github.com/Roland0511/dsh-marktext"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 590,
-          "updated": 1796366062
-        }
-      },
-      "versions": [
-        {
-          "version": "0.1.17",
-          "publishTimestamp": 1796366062,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Roland0511/dsh-marktext",
-            "commit": "328ae10a1fd8c0a5001d2f05e5456328ed7bdf74"
           }
         }
       ]
