@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-26T18:32:07.641Z",
-  "durationMs": 21815,
+  "builtAt": "2026-12-27T07:57:12.229Z",
+  "durationMs": 24948,
   "total": 3371,
   "npm": 3314,
   "git": 57,
@@ -11,6 +11,6 @@
   "errors": 51,
   "attempted": 200,
   "retained": 12,
-  "bytes": 4281224,
-  "sha256": "49317afefd3974dd985fc6720990df3e45573351fe81e86c772808cd07069368"
+  "bytes": 4281216,
+  "sha256": "261a3ed2b62ff7575f084c2b0585ceb9decfa1a2fe3c10546006bb60a671ac5d"
 }
