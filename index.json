@@ -251,7 +251,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 41626,
+          "stars": 41646,
           "updated": 1798449250
         }
       },
@@ -281,7 +281,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 33040,
+          "stars": 33053,
           "updated": 1798536204
         }
       },
@@ -346,18 +346,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 23227,
-          "updated": 1798613634
+          "stars": 23403,
+          "updated": 1798644339
         }
       },
       "versions": [
         {
-          "version": "1.9.10",
-          "publishTimestamp": 1798613634,
+          "version": "1.9.11",
+          "publishTimestamp": 1798644339,
           "source": {
             "type": "git",
             "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-            "commit": "a4bdb50976610931a71d2a498f7f917fc019b92e"
+            "commit": "374e60e710b18fa7004f0134aac47846aec66a44"
           }
         }
       ]
@@ -446,18 +446,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 12331,
-          "updated": 1798587602
+          "stars": 12534,
+          "updated": 1798624024
         }
       },
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1798587602,
+          "publishTimestamp": 1798624024,
           "source": {
             "type": "git",
             "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-            "commit": "a0d72206d7fc610282a9f55f3d4c40dd357743ba"
+            "commit": "9b1c8be5fb27fde9682f1b7e830227a9a0d21132"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.4 <0.4.0"
@@ -479,18 +479,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 11746,
-          "updated": 1798620359
+          "stars": 11771,
+          "updated": 1798673607
         }
       },
       "versions": [
         {
           "version": "0.33.0",
-          "publishTimestamp": 1798620359,
+          "publishTimestamp": 1798673607,
           "source": {
             "type": "git",
             "url": "https://github.com/superdesigndev/treg",
-            "commit": "db8b9533c236390b011c1e1082dae17917fc048e"
+            "commit": "55c67c790fb689c2c1c667cd0758290e049d4987"
           }
         }
       ]
@@ -509,18 +509,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 11515,
-          "updated": 1798605258
+          "stars": 11576,
+          "updated": 1798622759
         }
       },
       "versions": [
         {
           "version": "1.5.6",
-          "publishTimestamp": 1798605258,
+          "publishTimestamp": 1798622759,
           "source": {
             "type": "git",
             "url": "https://github.com/elysia395/dsh-wallpaper-engine",
-            "commit": "99d06ee74913542c43ab0059785458d77a66b691"
+            "commit": "d3a078bb7eaf515af42d6e8dc5a47f2e0b0748b4"
           },
           "engines": {
             "dsh": "^0.1.0-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1"
@@ -575,7 +575,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7683,
+          "stars": 7704,
           "updated": 1791870646
         }
       },
@@ -605,14 +605,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7222,
-          "updated": 1798548429
+          "stars": 7227,
+          "updated": 1798660438
         }
       },
       "versions": [
         {
           "version": "0.6.6",
-          "publishTimestamp": 1798548429,
+          "publishTimestamp": 1798660438,
           "source": {
             "type": "git",
             "url": "https://github.com/QingYunA/answer-me-with-html",
@@ -635,18 +635,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 6619,
-          "updated": 1798546769
+          "stars": 6623,
+          "updated": 1798656917
         }
       },
       "versions": [
         {
           "version": "0.5.13",
-          "publishTimestamp": 1798546769,
+          "publishTimestamp": 1798656917,
           "source": {
             "type": "git",
             "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "4d5e9b1c3d937ec8c40f39b6743c33dd605bf759"
+            "commit": "b082f8409815a035723c879025175f95904a5f55"
           },
           "engines": {
             "dsh": ">=0.4.0-rc.1"
@@ -668,18 +668,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 4160,
-          "updated": 1798530707
+          "stars": 4212,
+          "updated": 1798624864
         }
       },
       "versions": [
         {
-          "version": "0.2.7",
-          "publishTimestamp": 1798530707,
+          "version": "0.2.8",
+          "publishTimestamp": 1798624864,
           "source": {
             "type": "git",
             "url": "https://github.com/uumit-ai/dsh-uumit-remote",
-            "commit": "ce06f1ebfbb2af918f502e40a01ee262e0634642"
+            "commit": "2626e538e65c238caa9cf71c34d946cf806fe659"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2"
@@ -701,7 +701,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 3526,
+          "stars": 3540,
           "updated": 1797927173
         }
       },
@@ -803,18 +803,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2650,
-          "updated": 1798617405
+          "stars": 2658,
+          "updated": 1798662832
         }
       },
       "versions": [
         {
           "version": "3.1.0-alpha.2.1",
-          "publishTimestamp": 1798617405,
+          "publishTimestamp": 1798662832,
           "source": {
             "type": "git",
             "url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
-            "commit": "109b14235ad1f56036423276f88ce7c7a0a8afa6"
+            "commit": "5e07313790c30645a2a3c77ca5a6e9ea749f6fd7"
           }
         }
       ]
@@ -833,7 +833,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2614,
+          "stars": 2615,
           "updated": 1798451897
         }
       },
@@ -866,7 +866,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2464,
+          "stars": 2465,
           "updated": 1798539212
         }
       },
@@ -896,7 +896,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2239,
+          "stars": 2242,
           "updated": 1796500990
         }
       },
@@ -960,7 +960,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2033,
+          "stars": 2036,
           "updated": 1797270131
         }
       },
@@ -993,7 +993,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1879,
+          "stars": 1919,
           "updated": 1798542860
         }
       },
@@ -1023,7 +1023,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1746,
+          "stars": 1749,
           "updated": 1798563897
         }
       },
@@ -1053,21 +1053,21 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1571,
-          "updated": 1798606232
+          "stars": 1572,
+          "updated": 1798644816
         }
       },
       "versions": [
         {
-          "version": "0.15.0",
-          "publishTimestamp": 1798606232,
+          "version": "0.15.1",
+          "publishTimestamp": 1798644816,
           "source": {
             "type": "git",
             "url": "https://github.com/modelgo/dsh-modelgo-provider",
-            "commit": "b358a8d0f1796d1847131ff1de5da4e0a5771d47"
+            "commit": "2042e93c6348fd49e4c05a15944f31a7617025c4"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0"
+            "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.4.1-0 || >=0.4.1-0 <0.5.0-0"
           }
         }
       ]
@@ -1086,7 +1086,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1539,
+          "stars": 1538,
           "updated": 1798467274
         }
       },
@@ -1119,7 +1119,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1452,
+          "stars": 1455,
           "updated": 1797597653
         }
       },
@@ -1176,7 +1176,7 @@
         "en": "dsh-game-studio"
       },
       "description": {
-        "en": "Describe a small 2D/3D game in one sentence, playtest in headless Chrome, swap in AI art, export WeChat Mini Games (< 4 MB), and publish to GitHub Pages — for DeepSeek Harness, Codex, Claude Code, and Antigravity."
+        "en": "Describe a small 2D/3D game in one sentence, playtest in headless Chrome, swap in AI art, package mini games and creator kits for ten platforms, and publish to GitHub Pages — for DeepSeek Harness, Codex, Claude Code, and Antigravity."
       },
       "homepage": "https://github.com/ZSeven-W/dsh-game-studio",
       "repository": {
@@ -1185,17 +1185,17 @@
       "metadata": {
         "sortKeys": {
           "stars": 1369,
-          "updated": 1798619770
+          "updated": 1798659425
         }
       },
       "versions": [
         {
-          "version": "0.1.0-rc.11",
-          "publishTimestamp": 1798619770,
+          "version": "0.1.0-rc.14",
+          "publishTimestamp": 1798659425,
           "source": {
             "type": "git",
             "url": "https://github.com/ZSeven-W/dsh-game-studio",
-            "commit": "7bd1f7df00b6386327ce07894d356e4178ec40e3"
+            "commit": "8bdcae3c7425f6efc41aa7c46e903a28eae22d62"
           }
         }
       ]
@@ -1214,7 +1214,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1340,
+          "stars": 1341,
           "updated": 1798547004
         }
       },
@@ -1247,7 +1247,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1331,
+          "stars": 1332,
           "updated": 1796016590
         }
       },
@@ -1280,7 +1280,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1244,
+          "stars": 1248,
           "updated": 1798619657
         }
       },
@@ -1313,7 +1313,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1226,
+          "stars": 1229,
           "updated": 1787289803
         }
       },
@@ -1343,7 +1343,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1221,
+          "stars": 1223,
           "updated": 1794596232
         }
       },
@@ -1376,18 +1376,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1184,
-          "updated": 1798612600
+          "stars": 1191,
+          "updated": 1798652288
         }
       },
       "versions": [
         {
           "version": "0.5.233",
-          "publishTimestamp": 1798612600,
+          "publishTimestamp": 1798652288,
           "source": {
             "type": "git",
             "url": "https://github.com/WNLUO/dsh-mobile-plugin",
-            "commit": "a8a71fbc584f8b7b33ecc5722ef17242d80003ba"
+            "commit": "10c9f3f304c7ed36952d0b269e4f58a4a305daa8"
           },
           "engines": {
             "dsh": ">=0.2.0-0 || ^0.3.0-0 || ^0.4.0-alpha.1 || ^0.4.0-0 || ^0.4.1-0"
@@ -1511,7 +1511,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1062,
+          "stars": 1067,
           "updated": 1791044987
         }
       },
@@ -1542,20 +1542,20 @@
       "metadata": {
         "sortKeys": {
           "stars": 1039,
-          "updated": 1798614932
+          "updated": 1798652796
         }
       },
       "versions": [
         {
-          "version": "0.87.3",
-          "publishTimestamp": 1798614932,
+          "version": "0.87.5",
+          "publishTimestamp": 1798652796,
           "source": {
             "type": "git",
             "url": "https://github.com/Alice-Marx/dsh-model-router",
-            "commit": "1920ac128f4dcf4068b036aca4a8d6f08a2bf4d9"
+            "commit": "b92ec66b57cb0986c009e71c20143bb18dfe26c6"
           },
           "engines": {
-            "dsh": "0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5"
+            "dsh": "0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-rc.2"
           }
         }
       ]
@@ -1574,7 +1574,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 987,
+          "stars": 988,
           "updated": 1797711616
         }
       },
@@ -1621,6 +1621,39 @@
       ]
     },
     {
+      "name": "dsh-dl-server",
+      "title": {
+        "en": "dsh-download-server"
+      },
+      "description": {
+        "en": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness."
+      },
+      "homepage": "https://github.com/Jestions-dev/dsh-download-server",
+      "repository": {
+        "url": "https://github.com/Jestions-dev/dsh-download-server"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 937,
+          "updated": 1798618704
+        }
+      },
+      "versions": [
+        {
+          "version": "0.10.12",
+          "publishTimestamp": 1798618704,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jestions-dev/dsh-download-server",
+            "commit": "3b6707f72195e005191c6a3da61ede909776fd28"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-startup-screen",
       "title": {
         "en": "dsh-startup-screen"
@@ -1651,39 +1684,6 @@
       ]
     },
     {
-      "name": "dsh-dl-server",
-      "title": {
-        "en": "dsh-download-server"
-      },
-      "description": {
-        "en": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness."
-      },
-      "homepage": "https://github.com/Jestions-dev/dsh-download-server",
-      "repository": {
-        "url": "https://github.com/Jestions-dev/dsh-download-server"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 923,
-          "updated": 1798618704
-        }
-      },
-      "versions": [
-        {
-          "version": "0.10.11",
-          "publishTimestamp": 1798618704,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Jestions-dev/dsh-download-server",
-            "commit": "3b6707f72195e005191c6a3da61ede909776fd28"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.1"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-see-now",
       "title": {
         "en": "dsh-see-now"
@@ -1697,7 +1697,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 908,
+          "stars": 910,
           "updated": 1798549881
         }
       },
@@ -1727,18 +1727,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 882,
-          "updated": 1798604593
+          "stars": 885,
+          "updated": 1798646581
         }
       },
       "versions": [
         {
-          "version": "1.9.141",
-          "publishTimestamp": 1798604593,
+          "version": "1.9.143",
+          "publishTimestamp": 1798646581,
           "source": {
             "type": "git",
             "url": "https://github.com/Han-1413141/dsh-cost-meter",
-            "commit": "93b5911a3ac1f5801c916b6390647279fa235b33"
+            "commit": "c597ffdc9621e0459da5388c80dcd9ad6811012f"
           },
           "engines": {
             "dsh": "*"
@@ -1797,7 +1797,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 815,
+          "stars": 816,
           "updated": 1798466723
         }
       },
@@ -1861,14 +1861,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 788,
-          "updated": 1798457402
+          "stars": 789,
+          "updated": 1798664126
         }
       },
       "versions": [
         {
           "version": "3.9.0",
-          "publishTimestamp": 1798457402,
+          "publishTimestamp": 1798664126,
           "source": {
             "type": "git",
             "url": "https://github.com/XDTrees/dsh-xdpool",
@@ -1876,6 +1876,36 @@
           },
           "engines": {
             "dsh": "^0.1.5-rc.1 || ^0.2.0 || ^0.3.0-rc.0 || ^0.4.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-marktext",
+      "title": {
+        "en": "dsh-marktext"
+      },
+      "description": {
+        "en": "MarkText (muya) WYSIWYG Markdown editor in the DeepSeek Harness right sidebar: open .md files, edit them as rendered documents, save back with a version guard."
+      },
+      "homepage": "https://github.com/Roland0511/dsh-marktext",
+      "repository": {
+        "url": "https://github.com/Roland0511/dsh-marktext"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 723,
+          "updated": 1798543760
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.21",
+          "publishTimestamp": 1798543760,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Roland0511/dsh-marktext",
+            "commit": "2a40ea414409594bdef066496a595944447c8f12"
           }
         }
       ]
@@ -1928,7 +1958,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 712,
+          "stars": 714,
           "updated": 1798619789
         }
       },
@@ -1948,31 +1978,34 @@
       ]
     },
     {
-      "name": "dsh-marktext",
+      "name": "dsh-agent-compare",
       "title": {
-        "en": "dsh-marktext"
+        "en": "dsh-agent-compare"
       },
       "description": {
-        "en": "MarkText (muya) WYSIWYG Markdown editor in the DeepSeek Harness right sidebar: open .md files, edit them as rendered documents, save back with a version guard."
+        "en": "让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then review and adopt."
       },
-      "homepage": "https://github.com/Roland0511/dsh-marktext",
+      "homepage": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
       "repository": {
-        "url": "https://github.com/Roland0511/dsh-marktext"
+        "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare"
       },
       "metadata": {
         "sortKeys": {
-          "stars": 708,
-          "updated": 1798543760
+          "stars": 711,
+          "updated": 1798654293
         }
       },
       "versions": [
         {
-          "version": "0.1.21",
-          "publishTimestamp": 1798543760,
+          "version": "4.3.0",
+          "publishTimestamp": 1798654293,
           "source": {
             "type": "git",
-            "url": "https://github.com/Roland0511/dsh-marktext",
-            "commit": "2a40ea414409594bdef066496a595944447c8f12"
+            "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+            "commit": "60738c306086b503dd63c95bb908184163ba98a6"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
           }
         }
       ]
@@ -1991,7 +2024,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 704,
+          "stars": 703,
           "updated": 1797605156
         }
       },
@@ -2036,39 +2069,6 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-agent-compare",
-      "title": {
-        "en": "dsh-agent-compare"
-      },
-      "description": {
-        "en": "让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then review and adopt."
-      },
-      "homepage": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-      "repository": {
-        "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 701,
-          "updated": 1798568748
-        }
-      },
-      "versions": [
-        {
-          "version": "4.3.0",
-          "publishTimestamp": 1798568748,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-            "commit": "426344667518f9ba1b1824a3e11a03d9f513a9fa"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
           }
         }
       ]
@@ -2120,7 +2120,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 678,
+          "stars": 684,
           "updated": 1797319277
         }
       },
