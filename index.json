@@ -251,7 +251,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 41646,
+          "stars": 41686,
           "updated": 1798449250
         }
       },
@@ -281,7 +281,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 33053,
+          "stars": 33094,
           "updated": 1798536204
         }
       },
@@ -346,18 +346,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 23403,
-          "updated": 1798644339
+          "stars": 23536,
+          "updated": 1798694428
         }
       },
       "versions": [
         {
           "version": "1.9.11",
-          "publishTimestamp": 1798644339,
+          "publishTimestamp": 1798694428,
           "source": {
             "type": "git",
             "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-            "commit": "374e60e710b18fa7004f0134aac47846aec66a44"
+            "commit": "797d947ddb4986e3ed385bff8b7b2a597afdf5dc"
           }
         }
       ]
@@ -446,14 +446,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 12534,
-          "updated": 1798624024
+          "stars": 12762,
+          "updated": 1798694633
         }
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798624024,
+          "version": "0.2.1",
+          "publishTimestamp": 1798694633,
           "source": {
             "type": "git",
             "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
@@ -479,18 +479,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 11771,
-          "updated": 1798673607
+          "stars": 11780,
+          "updated": 1798706581
         }
       },
       "versions": [
         {
           "version": "0.33.0",
-          "publishTimestamp": 1798673607,
+          "publishTimestamp": 1798706581,
           "source": {
             "type": "git",
             "url": "https://github.com/superdesigndev/treg",
-            "commit": "55c67c790fb689c2c1c667cd0758290e049d4987"
+            "commit": "486fe2a0b7185b46d449936535aab37c9cf6c7fc"
           }
         }
       ]
@@ -509,7 +509,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 11576,
+          "stars": 11629,
           "updated": 1798622759
         }
       },
@@ -575,7 +575,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7704,
+          "stars": 7716,
           "updated": 1791870646
         }
       },
@@ -605,7 +605,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7227,
+          "stars": 7234,
           "updated": 1798660438
         }
       },
@@ -635,7 +635,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 6623,
+          "stars": 6619,
           "updated": 1798656917
         }
       },
@@ -668,18 +668,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 4212,
-          "updated": 1798624864
+          "stars": 4377,
+          "updated": 1798705285
         }
       },
       "versions": [
         {
           "version": "0.2.8",
-          "publishTimestamp": 1798624864,
+          "publishTimestamp": 1798705285,
           "source": {
             "type": "git",
             "url": "https://github.com/uumit-ai/dsh-uumit-remote",
-            "commit": "2626e538e65c238caa9cf71c34d946cf806fe659"
+            "commit": "dded23ed5eb7784f2cb5b439a2f3319d85110a90"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2"
@@ -701,7 +701,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 3540,
+          "stars": 3550,
           "updated": 1797927173
         }
       },
@@ -803,7 +803,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2658,
+          "stars": 2663,
           "updated": 1798662832
         }
       },
@@ -833,7 +833,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2615,
+          "stars": 2616,
           "updated": 1798451897
         }
       },
@@ -866,7 +866,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2465,
+          "stars": 2464,
           "updated": 1798539212
         }
       },
@@ -896,7 +896,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2242,
+          "stars": 2243,
           "updated": 1796500990
         }
       },
@@ -960,7 +960,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2036,
+          "stars": 2037,
           "updated": 1797270131
         }
       },
@@ -993,7 +993,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1919,
+          "stars": 1938,
           "updated": 1798542860
         }
       },
@@ -1023,7 +1023,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1749,
+          "stars": 1758,
           "updated": 1798563897
         }
       },
@@ -1054,17 +1054,17 @@
       "metadata": {
         "sortKeys": {
           "stars": 1572,
-          "updated": 1798644816
+          "updated": 1798689169
         }
       },
       "versions": [
         {
           "version": "0.15.1",
-          "publishTimestamp": 1798644816,
+          "publishTimestamp": 1798689169,
           "source": {
             "type": "git",
             "url": "https://github.com/modelgo/dsh-modelgo-provider",
-            "commit": "2042e93c6348fd49e4c05a15944f31a7617025c4"
+            "commit": "92c0a073983c0896480cfebf149ea21a7226b22b"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.4.1-0 || >=0.4.1-0 <0.5.0-0"
@@ -1086,7 +1086,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1538,
+          "stars": 1540,
           "updated": 1798467274
         }
       },
@@ -1119,7 +1119,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1455,
+          "stars": 1461,
           "updated": 1797597653
         }
       },
@@ -1184,7 +1184,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1369,
+          "stars": 1373,
           "updated": 1798659425
         }
       },
@@ -1214,7 +1214,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1341,
+          "stars": 1342,
           "updated": 1798547004
         }
       },
@@ -1280,7 +1280,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1248,
+          "stars": 1247,
           "updated": 1798619657
         }
       },
@@ -1313,7 +1313,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1229,
+          "stars": 1232,
           "updated": 1787289803
         }
       },
@@ -1343,7 +1343,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1223,
+          "stars": 1225,
           "updated": 1794596232
         }
       },
@@ -1376,18 +1376,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1191,
-          "updated": 1798652288
+          "stars": 1194,
+          "updated": 1798691061
         }
       },
       "versions": [
         {
-          "version": "0.5.233",
-          "publishTimestamp": 1798652288,
+          "version": "0.5.235",
+          "publishTimestamp": 1798691061,
           "source": {
             "type": "git",
             "url": "https://github.com/WNLUO/dsh-mobile-plugin",
-            "commit": "10c9f3f304c7ed36952d0b269e4f58a4a305daa8"
+            "commit": "cbaf418c6d6855f3403885ff6bbb51888bd252d0"
           },
           "engines": {
             "dsh": ">=0.2.0-0 || ^0.3.0-0 || ^0.4.0-alpha.1 || ^0.4.0-0 || ^0.4.1-0"
@@ -1410,17 +1410,17 @@
       "metadata": {
         "sortKeys": {
           "stars": 1107,
-          "updated": 1798618122
+          "updated": 1798690187
         }
       },
       "versions": [
         {
           "version": "0.2.73",
-          "publishTimestamp": 1798618122,
+          "publishTimestamp": 1798690187,
           "source": {
             "type": "git",
             "url": "https://github.com/meka-im/google-trends-for-agent",
-            "commit": "ca71b2f774a293bd50eb3e11b16abac4fdde9a51"
+            "commit": "d501e3ad77c58345734e7df415a64cc0954d1b9d"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3 <0.3.0"
@@ -1511,7 +1511,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1067,
+          "stars": 1068,
           "updated": 1791044987
         }
       },
@@ -1634,7 +1634,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 937,
+          "stars": 949,
           "updated": 1798618704
         }
       },
@@ -1728,17 +1728,17 @@
       "metadata": {
         "sortKeys": {
           "stars": 885,
-          "updated": 1798646581
+          "updated": 1798706733
         }
       },
       "versions": [
         {
-          "version": "1.9.143",
-          "publishTimestamp": 1798646581,
+          "version": "1.9.147",
+          "publishTimestamp": 1798706733,
           "source": {
             "type": "git",
             "url": "https://github.com/Han-1413141/dsh-cost-meter",
-            "commit": "c597ffdc9621e0459da5388c80dcd9ad6811012f"
+            "commit": "483a613528dc7d46c836cc08736d86725bfe9f6c"
           },
           "engines": {
             "dsh": "*"
@@ -1797,7 +1797,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 816,
+          "stars": 818,
           "updated": 1798466723
         }
       },
@@ -1861,14 +1861,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 789,
-          "updated": 1798664126
+          "stars": 790,
+          "updated": 1798702598
         }
       },
       "versions": [
         {
           "version": "3.9.0",
-          "publishTimestamp": 1798664126,
+          "publishTimestamp": 1798702598,
           "source": {
             "type": "git",
             "url": "https://github.com/XDTrees/dsh-xdpool",
@@ -1876,6 +1876,39 @@
           },
           "engines": {
             "dsh": "^0.1.5-rc.1 || ^0.2.0 || ^0.3.0-rc.0 || ^0.4.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-grind",
+      "title": {
+        "en": "dsh-Grind"
+      },
+      "description": {
+        "en": "A learning plugin for DeepSeek Harness: a tutor plans a route with you, teaches on a whiteboard you can interrupt, and quizzes you afterwards."
+      },
+      "homepage": "https://github.com/SenmuuuuW/dsh-Grind",
+      "repository": {
+        "url": "https://github.com/SenmuuuuW/dsh-Grind"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 741,
+          "updated": 1798706068
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1798706068,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/SenmuuuuW/dsh-Grind",
+            "commit": "72b17cd87caf2867436601efb56a1358a17997e2"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2"
           }
         }
       ]
@@ -1911,6 +1944,72 @@
       ]
     },
     {
+      "name": "dsh-agent-compare",
+      "title": {
+        "en": "dsh-agent-compare"
+      },
+      "description": {
+        "en": "让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then review and adopt."
+      },
+      "homepage": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+      "repository": {
+        "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 722,
+          "updated": 1798654293
+        }
+      },
+      "versions": [
+        {
+          "version": "4.3.0",
+          "publishTimestamp": 1798654293,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+            "commit": "60738c306086b503dd63c95bb908184163ba98a6"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-world",
+      "title": {
+        "en": "dsh-world"
+      },
+      "description": {
+        "en": "Cross-session memory, persona and life routines for DSH, with a world console, tool-free compaction, native QQ and Windows WeChat messaging, group history and quoted replies"
+      },
+      "homepage": "https://github.com/chenkezhen480/dsh-world",
+      "repository": {
+        "url": "https://github.com/chenkezhen480/dsh-world"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 716,
+          "updated": 1798702116
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.9",
+          "publishTimestamp": 1798702116,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/chenkezhen480/dsh-world",
+            "commit": "542fd49dd901b742dd237036359f9e564d04831a"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "@anionex/dsh-vision-toolkit",
       "title": "Anionex/dsh-vision-toolkit",
       "description": {
@@ -1941,72 +2040,6 @@
             "type": "npm"
           },
           "engines": {}
-        }
-      ]
-    },
-    {
-      "name": "dsh-world",
-      "title": {
-        "en": "dsh-world"
-      },
-      "description": {
-        "en": "Cross-session memory, persona and life routines for DSH, with a world console, tool-free compaction, native QQ and Windows WeChat messaging, group history and quoted replies"
-      },
-      "homepage": "https://github.com/chenkezhen480/dsh-world",
-      "repository": {
-        "url": "https://github.com/chenkezhen480/dsh-world"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 714,
-          "updated": 1798619789
-        }
-      },
-      "versions": [
-        {
-          "version": "0.9.9",
-          "publishTimestamp": 1798619789,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/chenkezhen480/dsh-world",
-            "commit": "542fd49dd901b742dd237036359f9e564d04831a"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-agent-compare",
-      "title": {
-        "en": "dsh-agent-compare"
-      },
-      "description": {
-        "en": "让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then review and adopt."
-      },
-      "homepage": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-      "repository": {
-        "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 711,
-          "updated": 1798654293
-        }
-      },
-      "versions": [
-        {
-          "version": "4.3.0",
-          "publishTimestamp": 1798654293,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-            "commit": "60738c306086b503dd63c95bb908184163ba98a6"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
-          }
         }
       ]
     },
@@ -2074,6 +2107,36 @@
       ]
     },
     {
+      "name": "@xqpsec/dsh-jailbreak",
+      "title": {
+        "en": "dsh-jailbreak"
+      },
+      "description": {
+        "en": "通用、零依赖的 LLM 红队请求变换内核：全任务 system-only 注入，保留宿主采样、工具、思考设置与用户格式；支持四种请求协议及可选轻量 HTTP 代理。旧 20 类策略保留为显式实验臂，历史结果不作为新内核效果声明。"
+      },
+      "homepage": "https://github.com/xqpsec/dsh-jailbreak",
+      "repository": {
+        "url": "https://github.com/xqpsec/dsh-jailbreak"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 687,
+          "updated": 1797319277
+        }
+      },
+      "versions": [
+        {
+          "version": "2.1.1",
+          "publishTimestamp": 1797319277,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xqpsec/dsh-jailbreak",
+            "commit": "caa955f7ffc8cfff8fae5bc7e6c91999df5c5394"
+          }
+        }
+      ]
+    },
+    {
       "name": "graph-memory",
       "title": {
         "en": "graph-memory"
@@ -2102,36 +2165,6 @@
           },
           "engines": {
             "dsh": ">=0.1.5"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@xqpsec/dsh-jailbreak",
-      "title": {
-        "en": "dsh-jailbreak"
-      },
-      "description": {
-        "en": "通用、零依赖的 LLM 红队请求变换内核：全任务 system-only 注入，保留宿主采样、工具、思考设置与用户格式；支持四种请求协议及可选轻量 HTTP 代理。旧 20 类策略保留为显式实验臂，历史结果不作为新内核效果声明。"
-      },
-      "homepage": "https://github.com/xqpsec/dsh-jailbreak",
-      "repository": {
-        "url": "https://github.com/xqpsec/dsh-jailbreak"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 684,
-          "updated": 1797319277
-        }
-      },
-      "versions": [
-        {
-          "version": "2.1.1",
-          "publishTimestamp": 1797319277,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/xqpsec/dsh-jailbreak",
-            "commit": "caa955f7ffc8cfff8fae5bc7e6c91999df5c5394"
           }
         }
       ]
