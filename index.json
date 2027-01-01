@@ -251,7 +251,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 41726,
+          "stars": 41745,
           "updated": 1798449250
         }
       },
@@ -281,7 +281,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 33115,
+          "stars": 33136,
           "updated": 1798536204
         }
       },
@@ -346,18 +346,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 23769,
-          "updated": 1798788905
+          "stars": 23918,
+          "updated": 1798830371
         }
       },
       "versions": [
         {
-          "version": "1.9.12",
-          "publishTimestamp": 1798788905,
+          "version": "1.9.13",
+          "publishTimestamp": 1798830371,
           "source": {
             "type": "git",
             "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-            "commit": "e6e142128210d70eca821bb5cda41ad8e4ae21d5"
+            "commit": "77e0dd2a49e54a9c97563f9c5a241bc4f345d53d"
           }
         }
       ]
@@ -446,7 +446,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 13181,
+          "stars": 13424,
           "updated": 1798694633
         }
       },
@@ -479,18 +479,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 11805,
-          "updated": 1798764232
+          "stars": 11813,
+          "updated": 1798836924
         }
       },
       "versions": [
         {
           "version": "0.33.0",
-          "publishTimestamp": 1798764232,
+          "publishTimestamp": 1798836924,
           "source": {
             "type": "git",
             "url": "https://github.com/superdesigndev/treg",
-            "commit": "ab606cfd82bbe36ab5b6671fc60b8a4866c71b2d"
+            "commit": "bf35f58d1157eb1184402a39490a340c3cdadd81"
           }
         }
       ]
@@ -509,7 +509,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 11720,
+          "stars": 11772,
           "updated": 1798771493
         }
       },
@@ -575,7 +575,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7747,
+          "stars": 7771,
           "updated": 1791870646
         }
       },
@@ -605,7 +605,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 7242,
+          "stars": 7250,
           "updated": 1798660438
         }
       },
@@ -635,18 +635,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 6624,
-          "updated": 1798738063
+          "stars": 6626,
+          "updated": 1798822111
         }
       },
       "versions": [
         {
-          "version": "0.5.13",
-          "publishTimestamp": 1798738063,
+          "version": "0.5.14",
+          "publishTimestamp": 1798822111,
           "source": {
             "type": "git",
             "url": "https://github.com/T-Auto/dsh-ops",
-            "commit": "062d88d78bf93c21d9ce766da896e3f05cd0f4c1"
+            "commit": "bcbe9f2e1744361cce7ae621d54fade180dd6627"
           },
           "engines": {
             "dsh": ">=0.4.0-rc.1"
@@ -701,7 +701,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 3564,
+          "stars": 3570,
           "updated": 1797927173
         }
       },
@@ -803,7 +803,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2674,
+          "stars": 2678,
           "updated": 1798662832
         }
       },
@@ -866,7 +866,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2467,
+          "stars": 2471,
           "updated": 1798539212
         }
       },
@@ -896,18 +896,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2244,
-          "updated": 1798793380
+          "stars": 2248,
+          "updated": 1798800951
         }
       },
       "versions": [
         {
           "version": "0.8.0",
-          "publishTimestamp": 1798793380,
+          "publishTimestamp": 1798800951,
           "source": {
             "type": "git",
             "url": "https://github.com/Ebony-Vinyl/EAC-design-world",
-            "commit": "c8a79917374b4e1974be45f45c82fb7b4287fe75"
+            "commit": "85b55a77f38c22a247bc7a8cac295ff9abd54ceb"
           }
         }
       ]
@@ -960,7 +960,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 2040,
+          "stars": 2045,
           "updated": 1797270131
         }
       },
@@ -993,7 +993,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1953,
+          "stars": 1963,
           "updated": 1798542860
         }
       },
@@ -1023,7 +1023,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1769,
+          "stars": 1778,
           "updated": 1798729872
         }
       },
@@ -1054,13 +1054,13 @@
       "metadata": {
         "sortKeys": {
           "stars": 1574,
-          "updated": 1798689169
+          "updated": 1798799411
         }
       },
       "versions": [
         {
           "version": "0.16.0",
-          "publishTimestamp": 1798689169,
+          "publishTimestamp": 1798799411,
           "source": {
             "type": "git",
             "url": "https://github.com/modelgo/dsh-modelgo-provider",
@@ -1086,7 +1086,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1539,
+          "stars": 1538,
           "updated": 1798467274
         }
       },
@@ -1119,7 +1119,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1465,
+          "stars": 1469,
           "updated": 1797597653
         }
       },
@@ -1184,7 +1184,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1380,
+          "stars": 1383,
           "updated": 1798659425
         }
       },
@@ -1247,7 +1247,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1335,
+          "stars": 1337,
           "updated": 1796016590
         }
       },
@@ -1267,6 +1267,36 @@
       ]
     },
     {
+      "name": "superdesign-dsh",
+      "title": {
+        "en": "superdesign-skill"
+      },
+      "description": {
+        "en": "Design frontend UI, presentations, and marketing graphics on the Superdesign infinite canvas — packaged as a DeepSeek Harness skill bundle."
+      },
+      "homepage": "https://github.com/superdesigndev/superdesign-skill",
+      "repository": {
+        "url": "https://github.com/superdesigndev/superdesign-skill"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 1264,
+          "updated": 1787289803
+        }
+      },
+      "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1787289803,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/superdesigndev/superdesign-skill",
+            "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b"
+          }
+        }
+      ]
+    },
+    {
       "name": "chatcut-agent-plugin",
       "title": {
         "en": "agent-plugin"
@@ -1280,7 +1310,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1254,
+          "stars": 1258,
           "updated": 1798619657
         }
       },
@@ -1300,31 +1330,34 @@
       ]
     },
     {
-      "name": "superdesign-dsh",
+      "name": "dsh-grind",
       "title": {
-        "en": "superdesign-skill"
+        "en": "dsh-Grind"
       },
       "description": {
-        "en": "Design frontend UI, presentations, and marketing graphics on the Superdesign infinite canvas — packaged as a DeepSeek Harness skill bundle."
+        "en": "A learning plugin for DeepSeek Harness: a tutor plans a route with you, teaches on a whiteboard you can interrupt, and quizzes you afterwards."
       },
-      "homepage": "https://github.com/superdesigndev/superdesign-skill",
+      "homepage": "https://github.com/SenmuuuuW/dsh-Grind",
       "repository": {
-        "url": "https://github.com/superdesigndev/superdesign-skill"
+        "url": "https://github.com/SenmuuuuW/dsh-Grind"
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1236,
-          "updated": 1787289803
+          "stars": 1256,
+          "updated": 1798819367
         }
       },
       "versions": [
         {
-          "version": "0.6.0",
-          "publishTimestamp": 1787289803,
+          "version": "0.5.4",
+          "publishTimestamp": 1798819367,
           "source": {
             "type": "git",
-            "url": "https://github.com/superdesigndev/superdesign-skill",
-            "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b"
+            "url": "https://github.com/SenmuuuuW/dsh-Grind",
+            "commit": "bf4f8a4d8b3e7848d602f81c96f1a17ef59c2ce4"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2"
           }
         }
       ]
@@ -1343,7 +1376,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1227,
+          "stars": 1230,
           "updated": 1794596232
         }
       },
@@ -1376,18 +1409,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1201,
-          "updated": 1798786664
+          "stars": 1209,
+          "updated": 1798831864
         }
       },
       "versions": [
         {
           "version": "0.5.237",
-          "publishTimestamp": 1798786664,
+          "publishTimestamp": 1798831864,
           "source": {
             "type": "git",
             "url": "https://github.com/WNLUO/dsh-mobile-plugin",
-            "commit": "0c929ee49e70c3b81b02e06378fbd91102144c49"
+            "commit": "7ff8fbd1c45dd22b3ca52fc846a8934db9bfc0ab"
           },
           "engines": {
             "dsh": ">=0.2.0-0 || ^0.3.0-0 || ^0.4.0-alpha.1 || ^0.4.0-0 || ^0.4.1-0"
@@ -1409,7 +1442,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 1107,
+          "stars": 1108,
           "updated": 1798690187
         }
       },
@@ -1621,39 +1654,6 @@
       ]
     },
     {
-      "name": "dsh-grind",
-      "title": {
-        "en": "dsh-Grind"
-      },
-      "description": {
-        "en": "A learning plugin for DeepSeek Harness: a tutor plans a route with you, teaches on a whiteboard you can interrupt, and quizzes you afterwards."
-      },
-      "homepage": "https://github.com/SenmuuuuW/dsh-Grind",
-      "repository": {
-        "url": "https://github.com/SenmuuuuW/dsh-Grind"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 955,
-          "updated": 1798793174
-        }
-      },
-      "versions": [
-        {
-          "version": "0.5.2",
-          "publishTimestamp": 1798793174,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/SenmuuuuW/dsh-Grind",
-            "commit": "0d6370b0963885914be230df49e82ef58fbbd338"
-          },
-          "engines": {
-            "dsh": ">=0.3.0-rc.2"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-dl-server",
       "title": {
         "en": "dsh-download-server"
@@ -1667,7 +1667,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 952,
+          "stars": 968,
           "updated": 1798618704
         }
       },
@@ -1700,7 +1700,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 927,
+          "stars": 928,
           "updated": 1794993438
         }
       },
@@ -1760,18 +1760,18 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 890,
-          "updated": 1798783483
+          "stars": 894,
+          "updated": 1798817643
         }
       },
       "versions": [
         {
-          "version": "1.9.152",
-          "publishTimestamp": 1798783483,
+          "version": "1.9.156",
+          "publishTimestamp": 1798817643,
           "source": {
             "type": "git",
             "url": "https://github.com/Han-1413141/dsh-cost-meter",
-            "commit": "152f47760346a2b0cb817f678295ffb40b81b4a1"
+            "commit": "28cb3e35c4362e95b01b253b6721ccb5306d3f76"
           },
           "engines": {
             "dsh": "*"
@@ -1830,7 +1830,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 818,
+          "stars": 819,
           "updated": 1798466723
         }
       },
@@ -1860,14 +1860,14 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 793,
-          "updated": 1798793292
+          "stars": 796,
+          "updated": 1798821946
         }
       },
       "versions": [
         {
           "version": "3.10.0",
-          "publishTimestamp": 1798793292,
+          "publishTimestamp": 1798821946,
           "source": {
             "type": "git",
             "url": "https://github.com/XDTrees/dsh-xdpool",
@@ -1914,39 +1914,6 @@
       ]
     },
     {
-      "name": "dsh-agent-compare",
-      "title": {
-        "en": "dsh-agent-compare"
-      },
-      "description": {
-        "en": "让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then review and adopt."
-      },
-      "homepage": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-      "repository": {
-        "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare"
-      },
-      "metadata": {
-        "sortKeys": {
-          "stars": 742,
-          "updated": 1798741194
-        }
-      },
-      "versions": [
-        {
-          "version": "4.3.0",
-          "publishTimestamp": 1798741194,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-            "commit": "f9f00246b1a92c25560d1a27f7b33d645f4cc945"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-marktext",
       "title": {
         "en": "dsh-marktext"
@@ -1960,7 +1927,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 738,
+          "stars": 753,
           "updated": 1798543760
         }
       },
@@ -1972,6 +1939,39 @@
             "type": "git",
             "url": "https://github.com/Roland0511/dsh-marktext",
             "commit": "2a40ea414409594bdef066496a595944447c8f12"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-agent-compare",
+      "title": {
+        "en": "dsh-agent-compare"
+      },
+      "description": {
+        "en": "让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then review and adopt."
+      },
+      "homepage": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+      "repository": {
+        "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare"
+      },
+      "metadata": {
+        "sortKeys": {
+          "stars": 749,
+          "updated": 1798828774
+        }
+      },
+      "versions": [
+        {
+          "version": "4.3.1",
+          "publishTimestamp": 1798828774,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+            "commit": "2dd996d3be7d7ab6984768ba71db1914432a2b23"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
           }
         }
       ]
@@ -1990,7 +1990,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 721,
+          "stars": 722,
           "updated": 1798726225
         }
       },
@@ -2057,7 +2057,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 703,
+          "stars": 705,
           "updated": 1797605156
         }
       },
@@ -2120,7 +2120,7 @@
       },
       "metadata": {
         "sortKeys": {
-          "stars": 687,
+          "stars": 691,
           "updated": 1797319277
         }
       },
